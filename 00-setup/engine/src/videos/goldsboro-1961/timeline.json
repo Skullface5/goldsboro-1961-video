@@ -1,0 +1,804 @@
+{
+ "fps": 30,
+ "duration": 704.08,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 4.162,
+   "text": "WEAPON No. 1  /  IN A TREE",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 6.44,
+   "text": "ONE SWITCH FROM DETONATION",
+   "cps": 16,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 10.68,
+   "text": "THE AIR FORCE SAID: NO DANGER",
+   "cps": 16,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 13.68,
+   "text": "THE SWITCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 14.18,
+   "text": "THE DIG",
+   "cps": 16,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 14.68,
+   "text": "THE MEMO",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 25.45,
+   "text": "JOHN F. KENNEDY  /  1961",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 35.242,
+   "text": "B-52G  /  SAC",
+   "cps": 16,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 50.58,
+   "text": "MK 39  MOD 2  /  ARMING SEQUENCE",
+   "cps": 16,
+   "ding": true
+  },
+  "s10": {
+   "kind": "hit",
+   "t": 53.58,
+   "dur": 0.5
+  },
+  "t11": {
+   "kind": "type",
+   "t": 55.9,
+   "text": "WHY WERE THEY OVER AMERICA?",
+   "cps": 16,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 67.6,
+   "text": "COVER ALL  /  AIRBORNE ALERT",
+   "cps": 16,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 84.45,
+   "text": "IN THE AIR: THEY CANNOT BE DESTROYED",
+   "cps": 16,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 95.67,
+   "text": "NOBODY HAD PRICED THE ACCIDENTS",
+   "cps": 16,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 97.08,
+   "text": "B-52G  /  4241ST STRATEGIC WING",
+   "cps": 16,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 107.16,
+   "text": "EIGHT MEN ABOARD",
+   "cps": 16,
+   "ding": true
+  },
+  "t17": {
+   "kind": "type",
+   "t": 107.66,
+   "text": "MAJ. WALTER TULLOCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 119.04,
+   "text": "KC-135  /  REFUELLING",
+   "cps": 16,
+   "ding": true
+  },
+  "t19": {
+   "kind": "type",
+   "t": 131.291,
+   "text": "37,000 LB IN THREE MINUTES",
+   "cps": 16,
+   "ding": true
+  },
+  "t20": {
+   "kind": "type",
+   "t": 133.92,
+   "text": "RETURN TO BASE",
+   "cps": 16,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 139.02,
+   "text": "TWO HOURS BURNING FUEL",
+   "cps": 16,
+   "ding": true
+  },
+  "t22": {
+   "kind": "type",
+   "t": 139.52,
+   "text": "10,000 FT - CONTROL LOST",
+   "cps": 16,
+   "ding": true
+  },
+  "t23": {
+   "kind": "type",
+   "t": 147.71,
+   "text": "THE RIGHT WING FAILED",
+   "cps": 16,
+   "ding": true
+  },
+  "t24": {
+   "kind": "type",
+   "t": 152.79,
+   "text": "CREW OUT AT 9,000 FT",
+   "cps": 16,
+   "ding": true
+  },
+  "t25": {
+   "kind": "type",
+   "t": 154.81,
+   "text": "FIVE LIVED",
+   "cps": 16,
+   "ding": true
+  },
+  "t26": {
+   "kind": "type",
+   "t": 155.31,
+   "text": "THREE DID NOT",
+   "cps": 16,
+   "ding": true
+  },
+  "t27": {
+   "kind": "type",
+   "t": 184.37,
+   "text": "FARO  /  NORTH CAROLINA",
+   "cps": 16,
+   "ding": true
+  },
+  "t28": {
+   "kind": "type",
+   "t": 194.54,
+   "text": "BOTH WEAPONS ALREADY ARMING",
+   "cps": 16,
+   "ding": true
+  },
+  "t29": {
+   "kind": "type",
+   "t": 206.14,
+   "text": "WEAPON No. 1  /  PARACHUTE",
+   "cps": 16,
+   "ding": true
+  },
+  "t30": {
+   "kind": "type",
+   "t": 217.94,
+   "text": "PROBABLE TRAJECTORY  /  WEAPON No. 1",
+   "cps": 16,
+   "ding": true
+  },
+  "t31": {
+   "kind": "type",
+   "t": 228.35,
+   "text": "WEAPON No. 2  /  NO PARACHUTE",
+   "cps": 16,
+   "ding": true
+  },
+  "t32": {
+   "kind": "type",
+   "t": 251.694,
+   "text": "SEALED PIT  /  CORE ON BOARD",
+   "cps": 16,
+   "ding": true
+  },
+  "t33": {
+   "kind": "type",
+   "t": 257.11,
+   "text": "THE BOMBS OVER AMERICA WERE COMPLETE",
+   "cps": 16,
+   "ding": true
+  },
+  "t34": {
+   "kind": "type",
+   "t": 261.843,
+   "text": "THE INTENDED SEQUENCE",
+   "cps": 16,
+   "ding": true
+  },
+  "t35": {
+   "kind": "type",
+   "t": 267.589,
+   "text": "THE SEQUENCE THAT HAPPENED",
+   "cps": 16,
+   "ding": true
+  },
+  "t36": {
+   "kind": "type",
+   "t": 270.686,
+   "text": "A FIRING SIGNAL REACHED THE CORE",
+   "cps": 16,
+   "ding": true
+  },
+  "t37": {
+   "kind": "type",
+   "t": 274.499,
+   "text": "MC-772  ARM / SAFE  SWITCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t38": {
+   "kind": "type",
+   "t": 282.402,
+   "text": "THE LAST OF FOUR",
+   "cps": 16,
+   "ding": true
+  },
+  "k39": {
+   "kind": "hit",
+   "t": 287.6,
+   "dur": 0.4
+  },
+  "t40": {
+   "kind": "type",
+   "t": 291.919,
+   "text": "260 x HIROSHIMA",
+   "cps": 16,
+   "ding": true
+  },
+  "t41": {
+   "kind": "type",
+   "t": 292.419,
+   "text": "5 MI LEVELLED - 9 MI BURNS",
+   "cps": 16,
+   "ding": true
+  },
+  "t42": {
+   "kind": "type",
+   "t": 303.85,
+   "text": "FALLOUT DEPENDS ON THE WIND",
+   "cps": 16,
+   "ding": true
+  },
+  "t43": {
+   "kind": "type",
+   "t": 304.35,
+   "text": "WASHINGTON - BALTIMORE - PHILADELPHIA - NEW YORK",
+   "cps": 16,
+   "ding": true
+  },
+  "t44": {
+   "kind": "type",
+   "t": 312.617,
+   "text": "A FIELD NOBODY HAD WARNED",
+   "cps": 16,
+   "ding": true
+  },
+  "t45": {
+   "kind": "type",
+   "t": 317.01,
+   "text": "THE DIG",
+   "cps": 16,
+   "ding": true
+  },
+  "t46": {
+   "kind": "type",
+   "t": 325.03,
+   "text": "AIR POLICE ON THE PERIMETER",
+   "cps": 16,
+   "ding": true
+  },
+  "t47": {
+   "kind": "type",
+   "t": 325.53,
+   "text": "A FAMILY MOVED OUT",
+   "cps": 16,
+   "ding": true
+  },
+  "t48": {
+   "kind": "type",
+   "t": 345.15,
+   "text": "THREE DAYS FOR THE SWITCH",
+   "cps": 16,
+   "ding": true
+  },
+  "r49": {
+   "kind": "roll",
+   "t": 349.43,
+   "t2": 350.23,
+   "from": 1900,
+   "to": 1961
+  },
+  "t50": {
+   "kind": "type",
+   "t": 366.056,
+   "text": "NOT ECONOMICALLY FEASIBLE",
+   "cps": 16,
+   "ding": true
+  },
+  "t51": {
+   "kind": "type",
+   "t": 367.73,
+   "text": "FIRST DENIED - THEN CONFIRMED",
+   "cps": 16,
+   "ding": true
+  },
+  "t52": {
+   "kind": "type",
+   "t": 383.33,
+   "text": "THE SECONDARY LEFT IN THE GROUND",
+   "cps": 16,
+   "ding": true
+  },
+  "t53": {
+   "kind": "type",
+   "t": 391.07,
+   "text": "WAYNE COUNTY  /  TODAY",
+   "cps": 16,
+   "ding": true
+  },
+  "t54": {
+   "kind": "type",
+   "t": 418.911,
+   "text": "HOW CLOSE HAD IT BEEN?",
+   "cps": 16,
+   "ding": true
+  },
+  "t55": {
+   "kind": "type",
+   "t": 430.469,
+   "text": "1962  /  KILL AND OVERKILL",
+   "cps": 16,
+   "ding": true
+  },
+  "t56": {
+   "kind": "type",
+   "t": 430.969,
+   "text": "RALPH LAPP: A SINGLE SWITCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t57": {
+   "kind": "type",
+   "t": 432.66,
+   "text": "OFFICIALS DENIED IT",
+   "cps": 16,
+   "ding": true
+  },
+  "r58": {
+   "kind": "roll",
+   "t": 439.93,
+   "t2": 440.73,
+   "from": 1900,
+   "to": 1969
+  },
+  "t59": {
+   "kind": "type",
+   "t": 445.19,
+   "text": "SANDIA  /  WEAPONS SAFETY",
+   "cps": 16,
+   "ding": true
+  },
+  "t60": {
+   "kind": "type",
+   "t": 462.04,
+   "text": "ONE SIMPLE, LOW-VOLTAGE SWITCH",
+   "cps": 16,
+   "ding": true
+  },
+  "t61": {
+   "kind": "type",
+   "t": 462.54,
+   "text": "IN SPADES",
+   "cps": 16,
+   "ding": true
+  },
+  "t62": {
+   "kind": "type",
+   "t": 480.398,
+   "text": "NOT ADEQUATE FOR AIRBORNE ALERT",
+   "cps": 16,
+   "ding": true
+  },
+  "r63": {
+   "kind": "roll",
+   "t": 490.36,
+   "t2": 491.16,
+   "from": 1900,
+   "to": 2013
+  },
+  "t64": {
+   "kind": "type",
+   "t": 496.927,
+   "text": "FREEDOM OF INFORMATION ACT",
+   "cps": 16,
+   "ding": true
+  },
+  "t65": {
+   "kind": "type",
+   "t": 497.427,
+   "text": "THE GUARDIAN PUBLISHES IT",
+   "cps": 16,
+   "ding": true
+  },
+  "t66": {
+   "kind": "type",
+   "t": 519.191,
+   "text": "700 INCIDENTS - 1,250 WEAPONS - 1950-1968",
+   "cps": 16,
+   "ding": true
+  },
+  "t67": {
+   "kind": "type",
+   "t": 533.65,
+   "text": "WHAT WERE THE OTHERS LIKE?",
+   "cps": 16,
+   "ding": true
+  },
+  "t68": {
+   "kind": "type",
+   "t": 548.069,
+   "text": "MARS BLUFF  /  1958",
+   "cps": 16,
+   "ding": true
+  },
+  "t69": {
+   "kind": "type",
+   "t": 557.278,
+   "text": "THE CRATER TODAY",
+   "cps": 16,
+   "ding": true
+  },
+  "t70": {
+   "kind": "type",
+   "t": 566.898,
+   "text": "B-47  /  NO CORE ON BOARD",
+   "cps": 16,
+   "ding": true
+  },
+  "t71": {
+   "kind": "type",
+   "t": 578.402,
+   "text": "YUBA CITY  /  1961",
+   "cps": 16,
+   "ding": true
+  },
+  "t72": {
+   "kind": "type",
+   "t": 586.555,
+   "text": "PALOMARES  /  1966",
+   "cps": 16,
+   "ding": true
+  },
+  "t73": {
+   "kind": "type",
+   "t": 599.534,
+   "text": "THULE  /  1968",
+   "cps": 16,
+   "ding": true
+  },
+  "t74": {
+   "kind": "type",
+   "t": 606.961,
+   "text": "AIRBORNE ALERT CANCELLED",
+   "cps": 16,
+   "ding": true
+  },
+  "t75": {
+   "kind": "type",
+   "t": 616.06,
+   "text": "THE BOMBS DID NOT GO AWAY",
+   "cps": 16,
+   "ding": true
+  },
+  "t76": {
+   "kind": "type",
+   "t": 625.746,
+   "text": "SANDIA  /  BORROWED TIME",
+   "cps": 16,
+   "ding": true
+  },
+  "t77": {
+   "kind": "type",
+   "t": 634.717,
+   "text": "ALWAYS WHEN ORDERED",
+   "cps": 16,
+   "ding": true
+  },
+  "t78": {
+   "kind": "type",
+   "t": 635.217,
+   "text": "NEVER WHEN NOT",
+   "cps": 16,
+   "ding": true
+  },
+  "t79": {
+   "kind": "type",
+   "t": 639.45,
+   "text": "STRONG LINKS",
+   "cps": 16,
+   "ding": true
+  },
+  "t80": {
+   "kind": "type",
+   "t": 639.95,
+   "text": "WEAK LINKS",
+   "cps": 16,
+   "ding": true
+  },
+  "t81": {
+   "kind": "type",
+   "t": 640.45,
+   "text": "ENVIRONMENT SENSING",
+   "cps": 16,
+   "ding": true
+  },
+  "t82": {
+   "kind": "type",
+   "t": 640.95,
+   "text": "INSENSITIVE EXPLOSIVES",
+   "cps": 16,
+   "ding": true
+  },
+  "t83": {
+   "kind": "type",
+   "t": 661.606,
+   "text": "SEN. JOHN GLENN  /  1989",
+   "cps": 16,
+   "ding": true
+  },
+  "t84": {
+   "kind": "type",
+   "t": 670.599,
+   "text": "INERT UNTIL RELEASED",
+   "cps": 16,
+   "ding": true
+  },
+  "t85": {
+   "kind": "type",
+   "t": 686.43,
+   "text": "EVERYTHING ELSE FAILED THAT NIGHT",
+   "cps": 16,
+   "ding": true
+  },
+  "t86": {
+   "kind": "type",
+   "t": 688.66,
+   "text": "MC-772  /  RECOVERED",
+   "cps": 16,
+   "ding": true
+  },
+  "t87": {
+   "kind": "type",
+   "t": 696.168,
+   "text": "WAYNE COUNTY  /  NO DIGGING",
+   "cps": 16,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 3.61,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 24.9,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 34.69,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 50.03,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 67.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 96.53,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 118.49,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 133.37,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 147.16,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 183.82,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 205.59,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 217.39,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 227.8,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 251.14,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 261.29,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 267.04,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 273.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 281.85,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 287.0,
+   "name": "paper",
+   "gain": -16
+  },
+  {
+   "t": 312.07,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 316.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 349.43,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 367.18,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 390.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 439.93,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 444.64,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 490.36,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 547.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 556.73,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 566.35,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 577.85,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 586.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 598.98,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 625.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 661.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 688.11,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 695.62,
+   "name": "paper",
+   "gain": -17
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+name: render
+on:
+  workflow_dispatch:
+jobs:
+  chunk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: install deps
+        working-directory: 00-setup/engine
+        run: npm ci --no-audit --no-fund
+      - name: install arabic font (fontconfig)
+        run: |
+          mkdir -p ~/.fonts
+          cp 00-setup/engine/public/fonts/*.ttf ~/.fonts/ || true
+          fc-cache -f
+          fc-list | grep -i scheherazade | head -3
+      - name: render chunk ${{ matrix.chunk }}
+        working-directory: 00-setup/engine
+        run: |
+          set -e
+          N=21123
+          C=${{ matrix.chunk }}
+          S=$(( C * N / 20 ))
+          E=$(( (C + 1) * N / 20 - 1 ))
+          if [ $C -eq 19 ]; then E=$(( N - 1 )); fi
+          echo "chunk $C frames $S..$E"
+          mkdir -p out
+          npx remotion render Goldsboro61 out/chunk-$C.mp4 --frames=$S-$E --muted --log=error
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: 00-setup/engine/out/chunk-*.mp4
+          retention-days: 3

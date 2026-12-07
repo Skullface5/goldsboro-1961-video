@@ -1,0 +1,57 @@
+name: finalize
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "render workflow run id"
+        required: true
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: download chunks
+        uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: chunk-*
+          merge-multiple: true
+          path: chunks
+      - name: concat + mux + derivatives
+        run: |
+          set -e
+          ls -la chunks
+          i=0; rm -f list.txt
+          while [ $i -lt 20 ]; do
+            f="chunks/chunk-$i.mp4"
+            [ -f "$f" ] || { echo "MISSING $f"; exit 1; }
+            echo "file '$PWD/$f'" >> list.txt
+            i=$((i+1))
+          done
+          ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy master_silent.mp4
+          ffmpeg -y -v error -i master_silent.mp4 -i 00-setup/engine/public/goldsboro-1961/mix.mp3 \
+            -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart goldsboro-1961.mp4
+          # middle rung: 1080p at CRF 22 -> ~8-10 Mbps, the right file for uploading
+          ffmpeg -y -v error -i goldsboro-1961.mp4 -c:v libx264 -crf 22 -preset slow \
+            -c:a aac -b:a 192k -movflags +faststart goldsboro-1961-1080p.mp4
+          ffmpeg -y -v error -i goldsboro-1961.mp4 -c:v libx264 -crf 27 -preset medium \
+            -c:a aac -b:a 160k -movflags +faststart goldsboro-1961-web.mp4
+          ffmpeg -y -v error -i goldsboro-1961.mp4 -vf scale=720:-2 -c:v libx264 -crf 28 -preset medium \
+            -c:a aac -b:a 128k -movflags +faststart goldsboro-1961-review.mp4
+          ls -la *.mp4
+          ffprobe -v error -show_entries format=duration,size -show_entries stream=width,height -of default=nw=1 goldsboro-1961.mp4
+      - name: publish release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          TAG="build-${{ inputs.run_id }}"
+          gh release delete "$TAG" -y || true
+          gh release create "$TAG" goldsboro-1961.mp4 goldsboro-1961-1080p.mp4 goldsboro-1961-web.mp4 goldsboro-1961-review.mp4 \
+            --title "goldsboro-1961 $TAG" --notes "rendered from run ${{ inputs.run_id }}"
