@@ -53,5 +53,15 @@ jobs:
           set -e
           TAG="build-${{ inputs.run_id }}"
           gh release delete "$TAG" -y || true
-          gh release create "$TAG" goldsboro-1961.mp4 goldsboro-1961-1080p.mp4 goldsboro-1961-web.mp4 goldsboro-1961-review.mp4 \
+          # GitHub caps a release asset at 2 GiB, so pick what fits and split the master if needed
+          FILES=""
+          for f in goldsboro-1961-1080p.mp4 goldsboro-1961-web.mp4 goldsboro-1961-review.mp4; do
+            [ -f "$f" ] && FILES="$FILES $f"
+          done
+          if [ -f goldsboro-1961.mp4 ]; then
+            SZ=$(stat -c%s goldsboro-1961.mp4)
+            if [ "$SZ" -lt 2000000000 ]; then FILES="$FILES goldsboro-1961.mp4"
+            else split -b 1900M goldsboro-1961.mp4 goldsboro-1961-master-part- && FILES="$FILES $(ls goldsboro-1961-master-part-*)"; fi
+          fi
+          gh release create "$TAG" $FILES \
             --title "goldsboro-1961 $TAG" --notes "rendered from run ${{ inputs.run_id }}"
