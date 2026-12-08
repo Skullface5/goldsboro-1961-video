@@ -1,0 +1,156 @@
+{
+ "1": {
+  "ss": 0.13,
+  "end": 62.99,
+  "art": "bomb_in_tree.jpg",
+  "lines": [
+   "TWO H-BOMBS",
+   "FELL ON",
+   "NORTH CAROLINA"
+  ],
+  "sub": "ONE SWITCH  \u00b7  PART 1",
+  "title": "Two H-Bombs Fell on America",
+  "desc_note": "The night a B-52 came apart over Goldsboro and dropped two hydrogen bombs.",
+  "t": 62.86
+ },
+ "2": {
+  "ss": 55.31,
+  "end": 138.62,
+  "art": "b52g.jpg",
+  "lines": [
+   "ARMED BOMBS",
+   "OVER AMERICA",
+   "EVERY DAY"
+  ],
+  "sub": "AIRBORNE ALERT  \u00b7  PART 2",
+  "title": "Armed Bombs Flew Over America Daily",
+  "desc_note": "Cover All put nuclear-armed bombers in the air around the clock, and one of them was leaking fuel.",
+  "t": 83.31
+ },
+ "3": {
+  "ss": 133.42,
+  "end": 199.1,
+  "art": "cleanup_1961.jpg",
+  "lines": [
+   "THE RIGHT",
+   "WING FAILED",
+   "AT 10,000 FT"
+  ],
+  "sub": "FARO, NORTH CAROLINA  \u00b7  PART 3",
+  "title": "The Bomber Broke Up Over Carolina",
+  "desc_note": "Eight men aboard, five parachutes out, and two bombs already arming as the aircraft came apart.",
+  "t": 65.68
+ },
+ "4": {
+  "ss": 194.14,
+  "end": 266.03,
+  "art": "mk39_casing.jpg",
+  "lines": [
+   "THE BOMBS",
+   "WERE",
+   "COMPLETE"
+  ],
+  "sub": "SEALED PIT  \u00b7  PART 4",
+  "title": "The Bombs Were Complete in Flight",
+  "desc_note": "A policy change in the late fifties sealed the plutonium core inside the weapon, so the bombs over America were live.",
+  "t": 71.89
+ },
+ "5": {
+  "ss": 259.15,
+  "end": 314.94,
+  "art": "switch_photo.jpg",
+  "lines": [
+   "THREE OF",
+   "FOUR SWITCHES",
+   "FAILED"
+  ],
+  "sub": "ONE HELD  \u00b7  PART 5",
+  "title": "Three of Four Safety Switches Failed",
+  "desc_note": "On impact a firing signal reached the core, and everything except one low-voltage switch failed.",
+  "t": 55.79
+ },
+ "6": {
+  "ss": 308.33,
+  "end": 367.23,
+  "art": "excavation.jpg",
+  "lines": [
+   "FOUR MONTHS",
+   "DIGGING",
+   "FOR A BOMB"
+  ],
+  "sub": "NOT ECONOMICALLY FEASIBLE  \u00b7  PART 6",
+  "title": "They Dug for a Buried Bomb for Months",
+  "desc_note": "The Air Force denied the search, then confirmed it. The crater took four months to empty.",
+  "t": 58.9
+ },
+ "7": {
+  "ss": 361.07,
+  "end": 420.4,
+  "art": "site_today.jpg",
+  "lines": [
+   "PART OF IT",
+   "IS STILL",
+   "IN THE GROUND"
+  ],
+  "sub": "WAYNE COUNTY  \u00b7  PART 7",
+  "title": "Part of the Bomb Is Still Buried",
+  "desc_note": "The secondary was never recovered. The government bought the field and kept an easement so nobody digs.",
+  "t": 59.33
+ },
+ "8": {
+  "ss": 414.96,
+  "end": 482.95,
+  "art": "sandia_lab_v2.jpg",
+  "lines": [
+   "THE MEMO",
+   "THEY KEPT",
+   "SECRET"
+  ],
+  "sub": "GOLDSBORO REVISITED  \u00b7  PART 8",
+  "title": "The Memo That Said the Bomb Was Unsafe",
+  "desc_note": "In 1969 a Sandia safety engineer wrote that the weapon should never have been carried over American towns.",
+  "t": 67.99
+ },
+ "9": {
+  "ss": 477.83,
+  "end": 538.44,
+  "art": "trajectory_w2.jpg",
+  "lines": [
+   "SEVEN HUNDRED",
+   "ACCIDENTS",
+   "IN 18 YEARS"
+  ],
+  "sub": "1950 - 1968  \u00b7  PART 9",
+  "title": "700 Nuclear Accidents in 18 Years",
+  "desc_note": "The memo stayed classified for 44 years. Schlosser found it under the Freedom of Information Act.",
+  "t": 60.61
+ },
+ "10": {
+  "ss": 533.25,
+  "end": 621.09,
+  "art": "mars_bluff_air.jpg",
+  "lines": [
+   "THE ACCIDENTS",
+   "KEPT",
+   "COMING"
+  ],
+  "sub": "MARS BLUFF - PALOMARES - THULE  \u00b7  PART 10",
+  "title": "The Accidents Kept Coming",
+  "desc_note": "Mars Bluff, Yuba City, Palomares, Thule - and a list long enough to end airborne alert for good.",
+  "t": 87.84
+ },
+ "11": {
+  "ss": 616.91,
+  "end": 704.08,
+  "art": "marker.jpg",
+  "lines": [
+   "ONE SWITCH",
+   "HELD",
+   "THAT NIGHT"
+  ],
+  "sub": "THE SWITCH THAT HELD  \u00b7  PART 11",
+  "title": "What It Took to Make Bombs Safe",
+  "desc_note": "Strong links, weak links, and a switch that survives in a photograph: bent, scorched, ordinary.",
+  "t": 87.17
+ }
+}

@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.63,Cap,,0,0,0,,{\k24}Two {\k41}bombs {\k33}were {\k16}no {\k49}longer
+Dialogue: 0,0:00:01.63,0:00:03.01,Cap,,0,0,0,,{\k49}inside {\k16}it {\k24}And {\k32}both {\k16}of
+Dialogue: 0,0:00:03.01,0:00:04.55,Cap,,0,0,0,,{\k32}them {\k24}had {\k57}already {\k41}begun
+Dialogue: 0,0:00:04.55,0:00:05.82,Cap,,0,0,0,,{\k16}to {\k24}arm {\k20}The {\k40}crew's {\k27}last
+Dialogue: 0,0:00:05.82,0:00:07.14,Cap,,0,0,0,,{\k33}sight {\k13}of {\k33}their {\k53}aircraft
+Dialogue: 0,0:00:07.14,0:00:08.27,Cap,,0,0,0,,{\k40}showed {\k26}both {\k46}weapons
+Dialogue: 0,0:00:08.27,0:00:09.82,Cap,,0,0,0,,{\k33}still {\k13}on {\k33}board {\k76}Somewhere
+Dialogue: 0,0:00:09.82,0:00:11.25,Cap,,0,0,0,,{\k17}in {\k25}the {\k34}fall {\k34}they {\k34}came
+Dialogue: 0,0:00:11.25,0:00:13.16,Cap,,0,0,0,,{\k25}off {\k33}The {\k55}first {\k33}one {\k44}fell
+Dialogue: 0,0:00:13.16,0:00:15.07,Cap,,0,0,0,,{\k44}with {\k33}its {\k100}parachute {\k14}As
+Dialogue: 0,0:00:15.07,0:00:15.98,Cap,,0,0,0,,{\k21}the {\k42}bomber {\k28}spun
+Dialogue: 0,0:00:15.98,0:00:17.51,Cap,,0,0,0,,{\k77}centrifugal {\k35}force {\k42}pulled
+Dialogue: 0,0:00:17.51,0:00:18.91,Cap,,0,0,0,,{\k8}a {\k49}lanyard {\k14}in {\k21}the {\k49}cockpit
+Dialogue: 0,0:00:18.91,0:00:19.95,Cap,,0,0,0,,{\k21}the {\k28}same {\k49}lanyard {\k8}a
+Dialogue: 0,0:00:19.95,0:00:21.21,Cap,,0,0,0,,{\k49}crewman {\k35}would {\k28}pull {\k14}to
+Dialogue: 0,0:00:21.21,0:00:22.53,Cap,,0,0,0,,{\k49}release {\k21}the {\k35}bombs {\k28}over
+Dialogue: 0,0:00:22.53,0:00:23.95,Cap,,0,0,0,,{\k14}an {\k35}enemy {\k28}city {\k16}In {\k49}effect
+Dialogue: 0,0:00:23.95,0:00:25.09,Cap,,0,0,0,,{\k24}the {\k65}aircraft {\k24}had
+Dialogue: 0,0:00:25.09,0:00:26.44,Cap,,0,0,0,,{\k65}released {\k33}them {\k37}The
+Dialogue: 0,0:00:26.44,0:00:28.52,Cap,,0,0,0,,{\k112}parachute {\k74}opened {\k22}The
+Dialogue: 0,0:00:28.52,0:00:29.96,Cap,,0,0,0,,{\k43}weapon {\k29}came {\k29}down {\k43}slowly
+Dialogue: 0,0:00:29.96,0:00:31.19,Cap,,0,0,0,,{\k22}and {\k50}stopped {\k15}in {\k8}a {\k29}tree
+Dialogue: 0,0:00:31.19,0:00:32.41,Cap,,0,0,0,,{\k36}about {\k8}a {\k29}mile {\k29}from {\k22}the
+Dialogue: 0,0:00:32.41,0:00:33.86,Cap,,0,0,0,,{\k36}crash {\k43}barely {\k50}damaged {\k15}The
+Dialogue: 0,0:00:33.86,0:00:34.62,Cap,,0,0,0,,{\k30}second {\k20}bomb {\k15}had {\k10}no
+Dialogue: 0,0:00:34.62,0:00:35.67,Cap,,0,0,0,,{\k45}parachute {\k12}It {\k24}fell {\k24}free
+Dialogue: 0,0:00:35.67,0:00:36.70,Cap,,0,0,0,,{\k36}struck {\k18}the {\k36}ground {\k12}at
+Dialogue: 0,0:00:36.70,0:00:37.78,Cap,,0,0,0,,{\k30}speed {\k18}and {\k30}broke {\k30}apart
+Dialogue: 0,0:00:37.78,0:00:39.05,Cap,,0,0,0,,{\k42}driving {\k36}itself {\k24}deep {\k24}into
+Dialogue: 0,0:00:39.05,0:00:40.37,Cap,,0,0,0,,{\k18}the {\k18}mud {\k12}of {\k8}a {\k30}field {\k48}Here
+Dialogue: 0,0:00:40.37,0:00:42.43,Cap,,0,0,0,,{\k24}is {\k36}the {\k48}part {\k48}that {\k48}took
+Dialogue: 0,0:00:42.43,0:00:44.61,Cap,,0,0,0,,{\k48}half {\k12}a {\k85}century {\k24}to {\k48}come
+Dialogue: 0,0:00:44.61,0:00:45.86,Cap,,0,0,0,,{\k36}out {\k14}In {\k21}the {\k55}nineteen
+Dialogue: 0,0:00:45.86,0:00:46.83,Cap,,0,0,0,,{\k48}fifties {\k8}a {\k41}bomb's
+Dialogue: 0,0:00:46.83,0:00:47.92,Cap,,0,0,0,,{\k62}plutonium {\k28}core {\k21}was
+Dialogue: 0,0:00:47.92,0:00:48.89,Cap,,0,0,0,,{\k48}usually {\k28}kept {\k14}in {\k8}a
+Dialogue: 0,0:00:48.89,0:00:50.19,Cap,,0,0,0,,{\k55}separate {\k62}container {\k14}on
+Dialogue: 0,0:00:50.19,0:00:51.57,Cap,,0,0,0,,{\k21}the {\k55}aircraft {\k62}installed
+Dialogue: 0,0:00:51.57,0:00:52.94,Cap,,0,0,0,,{\k28}only {\k28}when {\k21}the {\k34}order {\k28}came
+Dialogue: 0,0:00:52.94,0:00:54.52,Cap,,0,0,0,,{\k16}By {\k63}nineteen {\k40}sixty {\k24}one {\k16}to
+Dialogue: 0,0:00:54.52,0:00:55.95,Cap,,0,0,0,,{\k32}make {\k24}the {\k40}force {\k47}faster
+Dialogue: 0,0:00:55.95,0:00:57.29,Cap,,0,0,0,,{\k32}that {\k24}had {\k55}changed {\k24}the
+Dialogue: 0,0:00:57.29,0:00:58.80,Cap,,0,0,0,,{\k32}core {\k24}was {\k47}sealed {\k47}inside
+Dialogue: 0,0:00:58.80,0:01:00.40,Cap,,0,0,0,,{\k24}the {\k47}weapon {\k16}in {\k47}flight {\k26}The
+Dialogue: 0,0:01:00.40,0:01:01.79,Cap,,0,0,0,,{\k78}technical {\k35}name {\k17}is {\k9}a
+Dialogue: 0,0:01:01.79,0:01:03.21,Cap,,0,0,0,,{\k52}sealed {\k26}pit {\k13}It {\k32}meant {\k19}the
+Dialogue: 0,0:01:03.21,0:01:04.50,Cap,,0,0,0,,{\k32}bombs {\k26}over {\k45}America {\k26}were
+Dialogue: 0,0:01:04.50,0:01:05.92,Cap,,0,0,0,,{\k51}complete {\k23}The {\k45}change {\k23}was
+Dialogue: 0,0:01:05.92,0:01:07.28,Cap,,0,0,0,,{\k45}policy {\k23}not {\k61}accident {\k8}a
+Dialogue: 0,0:01:07.28,0:01:08.56,Cap,,0,0,0,,{\k45}bomber {\k30}that {\k23}has {\k15}to {\k15}be
+Dialogue: 0,0:01:08.56,0:01:10.00,Cap,,0,0,0,,{\k68}assembled {\k15}in {\k23}the {\k23}air {\k15}is
+Dialogue: 0,0:01:10.00,0:01:11.44,Cap,,0,0,0,,{\k8}a {\k45}bomber {\k30}that {\k23}may {\k38}never
+Dialogue: 0,0:01:11.44,0:01:11.89,Cap,,0,0,0,,{\k45}arrive

@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.20,Cap,,0,0,0,,{\k55}It {\k82}was {\k109}told {\k55}to {\k109}come {\k109}home
+Dialogue: 0,0:00:05.20,0:00:06.14,Cap,,0,0,0,,{\k14}For {\k14}two {\k23}hours {\k9}it {\k33}circled
+Dialogue: 0,0:00:06.14,0:00:07.07,Cap,,0,0,0,,{\k38}offshore {\k23}while {\k14}the {\k19}crew
+Dialogue: 0,0:00:07.07,0:00:07.87,Cap,,0,0,0,,{\k28}burned {\k14}the {\k19}fuel {\k19}down
+Dialogue: 0,0:00:07.87,0:00:09.22,Cap,,0,0,0,,{\k34}Then {\k17}it {\k50}turned {\k34}west
+Dialogue: 0,0:00:09.22,0:00:10.56,Cap,,0,0,0,,{\k59}towards {\k76}Goldsboro
+Dialogue: 0,0:00:10.56,0:00:11.67,Cap,,0,0,0,,{\k56}Descending {\k39}through {\k17}ten
+Dialogue: 0,0:00:11.67,0:00:12.51,Cap,,0,0,0,,{\k44}thousand {\k22}feet {\k17}the
+Dialogue: 0,0:00:12.51,0:00:13.34,Cap,,0,0,0,,{\k45}aircraft {\k39}stopped
+Dialogue: 0,0:00:13.34,0:00:15.33,Cap,,0,0,0,,{\k45}behaving {\k38}The {\k64}right {\k51}wing
+Dialogue: 0,0:00:15.33,0:00:17.48,Cap,,0,0,0,,{\k77}failed {\k34}The {\k12}B {\k57}fifty {\k34}two
+Dialogue: 0,0:00:17.48,0:00:19.10,Cap,,0,0,0,,{\k46}went {\k46}into {\k12}a {\k46}spin {\k13}The
+Dialogue: 0,0:00:19.10,0:00:19.92,Cap,,0,0,0,,{\k39}commander {\k30}ordered {\k13}the
+Dialogue: 0,0:00:19.92,0:00:20.47,Cap,,0,0,0,,{\k17}crew {\k13}out {\k9}at {\k17}nine
+Dialogue: 0,0:00:20.47,0:00:21.86,Cap,,0,0,0,,{\k34}thousand {\k17}feet {\k50}Five {\k37}men
+Dialogue: 0,0:00:21.86,0:00:23.94,Cap,,0,0,0,,{\k37}got {\k37}out {\k37}and {\k62}lived {\k20}One {\k13}of
+Dialogue: 0,0:00:23.94,0:00:25.16,Cap,,0,0,0,,{\k27}them {\k68}Lieutenant {\k27}Adam
+Dialogue: 0,0:00:25.16,0:00:26.51,Cap,,0,0,0,,{\k54}Mattocks {\k14}is {\k20}the {\k27}only {\k20}man
+Dialogue: 0,0:00:26.51,0:00:27.66,Cap,,0,0,0,,{\k34}known {\k13}to {\k27}have {\k41}jumped
+Dialogue: 0,0:00:27.66,0:00:28.88,Cap,,0,0,0,,{\k27}from {\k20}the {\k20}top {\k34}hatch {\k14}of {\k8}a
+Dialogue: 0,0:00:28.88,0:00:30.23,Cap,,0,0,0,,{\k8}B {\k34}fifty {\k20}two {\k20}and {\k54}survived
+Dialogue: 0,0:00:30.23,0:00:31.65,Cap,,0,0,0,,{\k47}without {\k14}an {\k54}ejection {\k27}seat
+Dialogue: 0,0:00:31.65,0:00:33.43,Cap,,0,0,0,,{\k27}The {\k44}pilot {\k44}Major {\k62}Tulloch
+Dialogue: 0,0:00:33.43,0:00:34.94,Cap,,0,0,0,,{\k53}landed {\k18}in {\k9}a {\k44}swamp {\k27}and
+Dialogue: 0,0:00:34.94,0:00:36.62,Cap,,0,0,0,,{\k27}was {\k62}missing {\k27}for {\k53}almost
+Dialogue: 0,0:00:36.62,0:00:38.19,Cap,,0,0,0,,{\k44}seven {\k44}hours {\k42}Three {\k26}men
+Dialogue: 0,0:00:38.19,0:00:39.61,Cap,,0,0,0,,{\k25}did {\k25}not {\k34}come {\k34}home {\k23}Major
+Dialogue: 0,0:00:39.61,0:00:40.57,Cap,,0,0,0,,{\k28}Eugene {\k32}Shelton {\k14}the {\k23}radar
+Dialogue: 0,0:00:40.57,0:00:41.44,Cap,,0,0,0,,{\k37}operator {\k14}was {\k23}forty {\k14}two
+Dialogue: 0,0:00:41.44,0:00:42.81,Cap,,0,0,0,,{\k36}Major {\k43}Eugene {\k58}Richards
+Dialogue: 0,0:00:42.81,0:00:44.40,Cap,,0,0,0,,{\k22}the {\k79}electronics {\k58}operator
+Dialogue: 0,0:00:44.40,0:00:45.34,Cap,,0,0,0,,{\k22}was {\k36}forty {\k36}three
+Dialogue: 0,0:00:45.34,0:00:47.01,Cap,,0,0,0,,{\k88}Technical {\k79}Sergeant
+Dialogue: 0,0:00:47.01,0:00:48.68,Cap,,0,0,0,,{\k69}Francis {\k69}Barnish {\k29}the
+Dialogue: 0,0:00:48.68,0:00:50.45,Cap,,0,0,0,,{\k59}gunner {\k29}was {\k59}thirty {\k30}six
+Dialogue: 0,0:00:50.45,0:00:51.67,Cap,,0,0,0,,{\k20}The {\k54}aircraft {\k34}broke {\k14}up
+Dialogue: 0,0:00:51.67,0:00:52.89,Cap,,0,0,0,,{\k34}above {\k20}the {\k47}tobacco {\k20}and
+Dialogue: 0,0:00:52.89,0:00:54.17,Cap,,0,0,0,,{\k41}cotton {\k41}fields {\k41}around {\k8}a
+Dialogue: 0,0:00:54.17,0:00:55.53,Cap,,0,0,0,,{\k68}crossroads {\k41}called {\k27}Faro
+Dialogue: 0,0:00:55.53,0:00:56.75,Cap,,0,0,0,,{\k41}twelve {\k34}miles {\k34}north {\k13}of
+Dialogue: 0,0:00:56.75,0:00:57.75,Cap,,0,0,0,,{\k20}the {\k27}base {\k13}At {\k40}twelve
+Dialogue: 0,0:00:57.75,0:00:58.74,Cap,,0,0,0,,{\k40}thirty {\k26}five {\k13}in {\k20}the
+Dialogue: 0,0:00:58.74,0:00:59.93,Cap,,0,0,0,,{\k46}morning {\k20}the {\k26}last {\k13}of {\k13}it
+Dialogue: 0,0:00:59.93,0:01:01.37,Cap,,0,0,0,,{\k20}hit {\k20}the {\k40}ground {\k24}Two {\k41}bombs
+Dialogue: 0,0:01:01.37,0:01:03.00,Cap,,0,0,0,,{\k33}were {\k16}no {\k49}longer {\k49}inside {\k16}it
+Dialogue: 0,0:01:03.00,0:01:04.30,Cap,,0,0,0,,{\k24}And {\k32}both {\k16}of {\k32}them {\k24}had
+Dialogue: 0,0:01:04.30,0:01:05.68,Cap,,0,0,0,,{\k57}already {\k41}begun {\k16}to {\k24}arm

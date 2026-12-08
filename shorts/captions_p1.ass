@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.02,Cap,,0,0,0,,{\k14}On {\k20}the {\k34}night {\k14}of {\k20}the
+Dialogue: 0,0:00:01.02,0:00:02.45,Cap,,0,0,0,,{\k41}twenty {\k41}fourth {\k14}of {\k48}January
+Dialogue: 0,0:00:02.45,0:00:03.74,Cap,,0,0,0,,{\k54}nineteen {\k34}sixty {\k20}one {\k20}two
+Dialogue: 0,0:00:03.74,0:00:05.03,Cap,,0,0,0,,{\k54}hydrogen {\k34}bombs {\k27}fell {\k14}on
+Dialogue: 0,0:00:05.03,0:00:06.26,Cap,,0,0,0,,{\k34}North {\k54}Carolina {\k21}One {\k14}of
+Dialogue: 0,0:00:06.26,0:00:07.32,Cap,,0,0,0,,{\k28}them {\k28}came {\k42}within {\k8}a
+Dialogue: 0,0:00:07.32,0:00:08.31,Cap,,0,0,0,,{\k42}single {\k42}switch {\k14}of
+Dialogue: 0,0:00:08.31,0:00:09.80,Cap,,0,0,0,,{\k71}detonating {\k28}over {\k21}the {\k28}East
+Dialogue: 0,0:00:09.80,0:00:11.25,Cap,,0,0,0,,{\k35}Coast {\k22}The {\k22}Air {\k37}Force {\k29}told
+Dialogue: 0,0:00:11.25,0:00:12.71,Cap,,0,0,0,,{\k22}the {\k51}country {\k37}there {\k22}was {\k15}no
+Dialogue: 0,0:00:12.71,0:00:14.16,Cap,,0,0,0,,{\k44}danger {\k29}This {\k14}is {\k22}the {\k36}story
+Dialogue: 0,0:00:14.16,0:00:15.39,Cap,,0,0,0,,{\k14}of {\k29}that {\k43}switch {\k14}of {\k22}the
+Dialogue: 0,0:00:15.39,0:00:16.54,Cap,,0,0,0,,{\k29}four {\k43}months {\k22}the {\k22}Air
+Dialogue: 0,0:00:16.54,0:00:17.99,Cap,,0,0,0,,{\k36}Force {\k36}spent {\k50}digging {\k22}for
+Dialogue: 0,0:00:17.99,0:00:19.14,Cap,,0,0,0,,{\k29}what {\k22}was {\k29}left {\k14}of {\k22}the
+Dialogue: 0,0:00:19.14,0:00:20.01,Cap,,0,0,0,,{\k29}bomb {\k22}and {\k14}of {\k22}the
+Dialogue: 0,0:00:20.01,0:00:21.31,Cap,,0,0,0,,{\k72}classified {\k29}memo {\k29}that
+Dialogue: 0,0:00:21.31,0:00:22.61,Cap,,0,0,0,,{\k43}proved {\k29}half {\k8}a {\k50}century
+Dialogue: 0,0:00:22.61,0:00:23.69,Cap,,0,0,0,,{\k36}later {\k22}how {\k36}close {\k14}it
+Dialogue: 0,0:00:23.69,0:00:25.10,Cap,,0,0,0,,{\k43}really {\k22}was {\k14}It {\k34}began {\k28}four
+Dialogue: 0,0:00:25.10,0:00:25.99,Cap,,0,0,0,,{\k27}days {\k34}after {\k8}a {\k21}new
+Dialogue: 0,0:00:25.99,0:00:27.29,Cap,,0,0,0,,{\k62}president {\k28}took {\k41}office
+Dialogue: 0,0:00:27.29,0:00:28.66,Cap,,0,0,0,,{\k27}John {\k48}Kennedy {\k21}had {\k27}been {\k14}in
+Dialogue: 0,0:00:28.66,0:00:29.83,Cap,,0,0,0,,{\k21}the {\k34}White {\k34}House {\k27}less
+Dialogue: 0,0:00:29.83,0:00:31.07,Cap,,0,0,0,,{\k28}than {\k8}a {\k28}week {\k27}when {\k21}one {\k14}of
+Dialogue: 0,0:00:31.07,0:00:32.37,Cap,,0,0,0,,{\k21}his {\k48}bombers {\k28}came {\k34}apart
+Dialogue: 0,0:00:32.37,0:00:33.70,Cap,,0,0,0,,{\k14}in {\k21}the {\k21}sky {\k21}The {\k56}aircraft
+Dialogue: 0,0:00:33.70,0:00:35.04,Cap,,0,0,0,,{\k21}was {\k8}a {\k8}B {\k35}fifty {\k21}two {\k42}eleven
+Dialogue: 0,0:00:35.04,0:00:36.23,Cap,,0,0,0,,{\k35}hours {\k28}into {\k8}a {\k49}routine
+Dialogue: 0,0:00:36.23,0:00:37.43,Cap,,0,0,0,,{\k42}patrol {\k56}carrying {\k21}two
+Dialogue: 0,0:00:37.43,0:00:38.91,Cap,,0,0,0,,{\k49}weapons {\k28}each {\k56}hundreds {\k14}of
+Dialogue: 0,0:00:38.91,0:00:40.39,Cap,,0,0,0,,{\k35}times {\k28}more {\k56}powerful {\k28}than
+Dialogue: 0,0:00:40.39,0:00:41.80,Cap,,0,0,0,,{\k21}the {\k28}bomb {\k28}that {\k63}destroyed
+Dialogue: 0,0:00:41.80,0:00:43.21,Cap,,0,0,0,,{\k63}Hiroshima {\k21}One {\k14}of {\k28}them {\k14}on
+Dialogue: 0,0:00:43.21,0:00:44.55,Cap,,0,0,0,,{\k21}its {\k21}way {\k28}down {\k21}did {\k42}almost
+Dialogue: 0,0:00:44.55,0:00:45.82,Cap,,0,0,0,,{\k70}everything {\k8}a {\k49}nuclear
+Dialogue: 0,0:00:45.82,0:00:47.09,Cap,,0,0,0,,{\k28}bomb {\k14}is {\k56}supposed {\k14}to {\k14}do
+Dialogue: 0,0:00:47.09,0:00:48.36,Cap,,0,0,0,,{\k28}when {\k14}it {\k14}is {\k49}dropped {\k14}in {\k8}a
+Dialogue: 0,0:00:48.36,0:00:49.95,Cap,,0,0,0,,{\k21}war {\k23}Its {\k69}parachute {\k46}opened
+Dialogue: 0,0:00:49.95,0:00:51.42,Cap,,0,0,0,,{\k22}Its {\k44}arming {\k59}sequence {\k22}ran
+Dialogue: 0,0:00:51.42,0:00:52.47,Cap,,0,0,0,,{\k21}Its {\k42}firing {\k42}signal
+Dialogue: 0,0:00:52.47,0:00:53.85,Cap,,0,0,0,,{\k49}reached {\k21}the {\k28}core {\k40}One
+Dialogue: 0,0:00:53.85,0:00:55.50,Cap,,0,0,0,,{\k80}switch {\k53}held {\k19}But {\k13}to
+Dialogue: 0,0:00:55.50,0:00:56.64,Cap,,0,0,0,,{\k63}understand {\k19}why {\k32}those
+Dialogue: 0,0:00:56.64,0:00:57.78,Cap,,0,0,0,,{\k32}bombs {\k25}were {\k25}over {\k32}North
+Dialogue: 0,0:00:57.78,0:00:59.05,Cap,,0,0,0,,{\k51}Carolina {\k13}at {\k19}all {\k19}you {\k25}have
+Dialogue: 0,0:00:59.05,0:01:00.07,Cap,,0,0,0,,{\k13}to {\k63}understand {\k25}what
+Dialogue: 0,0:01:00.07,0:01:01.34,Cap,,0,0,0,,{\k45}America {\k19}was {\k32}doing {\k13}in {\k19}the
+Dialogue: 0,0:01:01.34,0:01:02.67,Cap,,0,0,0,,{\k38}winter {\k13}of {\k51}nineteen {\k32}sixty
+Dialogue: 0,0:01:02.67,0:01:02.86,Cap,,0,0,0,,{\k19}one

@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.31,Cap,,0,0,0,,{\k48}Instead {\k21}the {\k34}first {\k27}bomb
+Dialogue: 0,0:00:01.31,0:00:02.48,Cap,,0,0,0,,{\k28}hung {\k14}in {\k8}a {\k28}tree {\k21}and {\k21}the
+Dialogue: 0,0:00:02.48,0:00:03.79,Cap,,0,0,0,,{\k41}second {\k21}lay {\k14}in {\k21}the {\k21}mud {\k14}of
+Dialogue: 0,0:00:03.79,0:00:05.16,Cap,,0,0,0,,{\k8}a {\k34}field {\k28}that {\k55}belonged {\k14}to
+Dialogue: 0,0:00:05.16,0:00:06.61,Cap,,0,0,0,,{\k41}people {\k41}nobody {\k21}had {\k41}warned
+Dialogue: 0,0:00:06.61,0:00:07.49,Cap,,0,0,0,,{\k14}The {\k14}Air {\k32}Force's {\k28}public
+Dialogue: 0,0:00:07.49,0:00:08.18,Cap,,0,0,0,,{\k37}position {\k14}was {\k19}calm
+Dialogue: 0,0:00:08.18,0:00:10.05,Cap,,0,0,0,,{\k80}Officials {\k36}said {\k44}there {\k27}was
+Dialogue: 0,0:00:10.05,0:00:11.66,Cap,,0,0,0,,{\k18}no {\k53}danger {\k18}of {\k9}a {\k62}nuclear
+Dialogue: 0,0:00:11.66,0:00:13.44,Cap,,0,0,0,,{\k44}blast {\k27}and {\k18}no {\k53}danger {\k36}from
+Dialogue: 0,0:00:13.44,0:00:14.83,Cap,,0,0,0,,{\k80}radiation {\k44}Privately {\k15}the
+Dialogue: 0,0:00:14.83,0:00:15.76,Cap,,0,0,0,,{\k20}site {\k15}was {\k34}treated {\k20}like {\k8}a
+Dialogue: 0,0:00:15.76,0:00:16.51,Cap,,0,0,0,,{\k54}battlefield {\k21}Air
+Dialogue: 0,0:00:16.51,0:00:17.99,Cap,,0,0,0,,{\k63}policemen {\k28}with {\k56}carbines
+Dialogue: 0,0:00:17.99,0:00:19.40,Cap,,0,0,0,,{\k42}sealed {\k21}the {\k63}perimeter {\k14}At
+Dialogue: 0,0:00:19.40,0:00:20.62,Cap,,0,0,0,,{\k36}least {\k22}one {\k43}family {\k21}was
+Dialogue: 0,0:00:20.62,0:00:21.84,Cap,,0,0,0,,{\k36}moved {\k21}out {\k14}of {\k21}its {\k29}home
+Dialogue: 0,0:00:21.84,0:00:23.46,Cap,,0,0,0,,{\k34}Fire {\k43}crews {\k34}from {\k51}across
+Dialogue: 0,0:00:23.46,0:00:25.00,Cap,,0,0,0,,{\k26}the {\k51}county {\k43}stood {\k17}by {\k17}in
+Dialogue: 0,0:00:25.00,0:00:26.62,Cap,,0,0,0,,{\k34}case {\k26}the {\k51}buried {\k51}bomb's
+Dialogue: 0,0:00:26.62,0:00:28.50,Cap,,0,0,0,,{\k103}conventional {\k85}explosives
+Dialogue: 0,0:00:28.50,0:00:29.94,Cap,,0,0,0,,{\k34}went {\k26}off {\k23}The {\k23}Air {\k38}Force
+Dialogue: 0,0:00:29.94,0:00:31.23,Cap,,0,0,0,,{\k38}asked {\k46}anyone {\k23}who {\k23}had
+Dialogue: 0,0:00:31.23,0:00:32.68,Cap,,0,0,0,,{\k46}picked {\k15}up {\k46}pieces {\k15}of {\k23}the
+Dialogue: 0,0:00:32.68,0:00:34.05,Cap,,0,0,0,,{\k61}aircraft {\k15}to {\k30}hand {\k30}them
+Dialogue: 0,0:00:34.05,0:00:35.73,Cap,,0,0,0,,{\k30}back {\k39}Then {\k30}the {\k69}digging
+Dialogue: 0,0:00:35.73,0:00:37.11,Cap,,0,0,0,,{\k69}started {\k12}It {\k25}took {\k31}three
+Dialogue: 0,0:00:37.11,0:00:38.11,Cap,,0,0,0,,{\k25}days {\k12}to {\k25}find {\k19}the {\k19}arm
+Dialogue: 0,0:00:38.11,0:00:39.04,Cap,,0,0,0,,{\k25}safe {\k38}switch {\k12}in {\k19}the
+Dialogue: 0,0:00:39.04,0:00:40.29,Cap,,0,0,0,,{\k37}crater {\k31}where {\k19}the {\k38}second
+Dialogue: 0,0:00:40.29,0:00:41.69,Cap,,0,0,0,,{\k25}bomb {\k19}had {\k25}gone {\k12}in {\k20}It {\k39}took
+Dialogue: 0,0:00:41.69,0:00:43.37,Cap,,0,0,0,,{\k39}four {\k59}months {\k20}to {\k49}empty
+Dialogue: 0,0:00:43.37,0:00:45.14,Cap,,0,0,0,,{\k39}that {\k39}hole {\k49}pumps {\k49}crews
+Dialogue: 0,0:00:45.14,0:00:46.61,Cap,,0,0,0,,{\k30}and {\k10}a {\k30}pit {\k39}that {\k39}kept
+Dialogue: 0,0:00:46.61,0:00:48.33,Cap,,0,0,0,,{\k69}filling {\k39}with {\k49}water {\k14}On
+Dialogue: 0,0:00:48.33,0:00:49.31,Cap,,0,0,0,,{\k21}the {\k35}first {\k14}of {\k28}June
+Dialogue: 0,0:00:49.31,0:00:50.64,Cap,,0,0,0,,{\k56}nineteen {\k35}sixty {\k21}one {\k21}the
+Dialogue: 0,0:00:50.64,0:00:51.97,Cap,,0,0,0,,{\k21}Air {\k35}Force {\k63}announced {\k14}it
+Dialogue: 0,0:00:51.97,0:00:52.94,Cap,,0,0,0,,{\k21}was {\k56}finished {\k20}All
+Dialogue: 0,0:00:52.94,0:00:54.45,Cap,,0,0,0,,{\k62}explosive {\k69}components {\k20}had
+Dialogue: 0,0:00:54.45,0:00:55.89,Cap,,0,0,0,,{\k27}been {\k48}removed {\k20}and {\k48}further
+Dialogue: 0,0:00:55.89,0:00:56.98,Cap,,0,0,0,,{\k55}recovery {\k20}was {\k14}in {\k21}its
+Dialogue: 0,0:00:56.98,0:00:58.35,Cap,,0,0,0,,{\k34}words {\k20}not {\k82}economically
+Dialogue: 0,0:00:58.35,0:00:58.90,Cap,,0,0,0,,{\k55}feasible

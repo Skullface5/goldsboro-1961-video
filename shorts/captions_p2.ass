@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.14,Cap,,0,0,0,,{\k19}But {\k13}to {\k63}understand {\k19}why
+Dialogue: 0,0:00:01.14,0:00:02.28,Cap,,0,0,0,,{\k32}those {\k32}bombs {\k25}were {\k25}over
+Dialogue: 0,0:00:02.28,0:00:03.43,Cap,,0,0,0,,{\k32}North {\k51}Carolina {\k13}at {\k19}all
+Dialogue: 0,0:00:03.43,0:00:04.63,Cap,,0,0,0,,{\k19}you {\k25}have {\k13}to {\k63}understand
+Dialogue: 0,0:00:04.63,0:00:05.84,Cap,,0,0,0,,{\k25}what {\k45}America {\k19}was {\k32}doing
+Dialogue: 0,0:00:05.84,0:00:06.66,Cap,,0,0,0,,{\k13}in {\k19}the {\k38}winter {\k13}of
+Dialogue: 0,0:00:06.66,0:00:07.89,Cap,,0,0,0,,{\k51}nineteen {\k32}sixty {\k19}one {\k21}The
+Dialogue: 0,0:00:07.89,0:00:09.17,Cap,,0,0,0,,{\k64}programme {\k21}was {\k42}called
+Dialogue: 0,0:00:09.17,0:00:10.30,Cap,,0,0,0,,{\k35}Cover {\k21}All {\k21}and {\k14}it {\k21}had
+Dialogue: 0,0:00:10.30,0:00:11.79,Cap,,0,0,0,,{\k35}begun {\k36}eight {\k28}days {\k50}earlier
+Dialogue: 0,0:00:11.79,0:00:12.76,Cap,,0,0,0,,{\k8}A {\k39}steady {\k39}ladder {\k13}of
+Dialogue: 0,0:00:12.76,0:00:14.06,Cap,,0,0,0,,{\k45}bombers {\k26}went {\k13}up {\k26}into {\k19}the
+Dialogue: 0,0:00:14.06,0:00:15.42,Cap,,0,0,0,,{\k52}Canadian {\k39}Arctic {\k20}and {\k26}back
+Dialogue: 0,0:00:15.42,0:00:16.40,Cap,,0,0,0,,{\k13}so {\k26}that {\k13}at {\k19}any {\k26}hour
+Dialogue: 0,0:00:16.40,0:00:17.69,Cap,,0,0,0,,{\k52}American {\k52}aircraft {\k26}were
+Dialogue: 0,0:00:17.69,0:00:19.12,Cap,,0,0,0,,{\k45}already {\k52}airborne {\k45}already
+Dialogue: 0,0:00:19.12,0:00:20.48,Cap,,0,0,0,,{\k33}armed {\k19}and {\k45}already {\k39}flying
+Dialogue: 0,0:00:20.48,0:00:21.65,Cap,,0,0,0,,{\k19}the {\k39}routes {\k26}they {\k32}would
+Dialogue: 0,0:00:21.65,0:00:22.89,Cap,,0,0,0,,{\k19}use {\k45}against {\k19}the {\k39}Soviet
+Dialogue: 0,0:00:22.89,0:00:24.05,Cap,,0,0,0,,{\k32}Union {\k23}The {\k38}logic {\k23}was
+Dialogue: 0,0:00:24.05,0:00:25.10,Cap,,0,0,0,,{\k46}simple {\k13}If {\k19}war {\k26}came
+Dialogue: 0,0:00:25.10,0:00:26.20,Cap,,0,0,0,,{\k45}bombers {\k46}sitting {\k13}on {\k8}a
+Dialogue: 0,0:00:26.20,0:00:27.05,Cap,,0,0,0,,{\k39}runway {\k33}could {\k13}be
+Dialogue: 0,0:00:27.05,0:00:28.28,Cap,,0,0,0,,{\k59}destroyed {\k13}in {\k20}the {\k32}first
+Dialogue: 0,0:00:28.28,0:00:29.67,Cap,,0,0,0,,{\k46}minutes {\k54}Bombers {\k16}in {\k23}the
+Dialogue: 0,0:00:29.67,0:00:31.16,Cap,,0,0,0,,{\k23}air {\k39}could {\k23}not {\k24}The {\k40}price
+Dialogue: 0,0:00:31.16,0:00:32.84,Cap,,0,0,0,,{\k24}was {\k32}that {\k56}nuclear {\k56}weapons
+Dialogue: 0,0:00:32.84,0:00:33.96,Cap,,0,0,0,,{\k24}now {\k32}flew {\k32}over {\k24}the
+Dialogue: 0,0:00:33.96,0:00:35.32,Cap,,0,0,0,,{\k56}country {\k40}every {\k24}day {\k16}in
+Dialogue: 0,0:00:35.32,0:00:36.84,Cap,,0,0,0,,{\k64}ordinary {\k56}weather {\k32}with
+Dialogue: 0,0:00:36.84,0:00:38.60,Cap,,0,0,0,,{\k64}ordinary {\k88}maintenance {\k24}and
+Dialogue: 0,0:00:38.60,0:00:39.96,Cap,,0,0,0,,{\k64}ordinary {\k72}accidents
+Dialogue: 0,0:00:39.96,0:00:40.75,Cap,,0,0,0,,{\k26}Nobody {\k13}had {\k26}priced {\k13}the
+Dialogue: 0,0:00:40.75,0:00:41.47,Cap,,0,0,0,,{\k39}accidents {\k13}yet {\k20}The
+Dialogue: 0,0:00:41.47,0:00:42.80,Cap,,0,0,0,,{\k53}aircraft {\k13}on {\k20}the {\k33}night {\k13}of
+Dialogue: 0,0:00:42.80,0:00:43.86,Cap,,0,0,0,,{\k20}the {\k40}twenty {\k33}third {\k13}of
+Dialogue: 0,0:00:43.86,0:00:45.00,Cap,,0,0,0,,{\k47}January {\k20}was {\k8}a {\k8}B {\k33}fifty
+Dialogue: 0,0:00:45.00,0:00:46.19,Cap,,0,0,0,,{\k20}two {\k8}G {\k27}from {\k20}the {\k27}four {\k20}two
+Dialogue: 0,0:00:46.19,0:00:47.39,Cap,,0,0,0,,{\k27}four {\k33}first {\k60}Strategic
+Dialogue: 0,0:00:47.39,0:00:48.59,Cap,,0,0,0,,{\k27}Wing {\k33}based {\k13}at {\k47}Seymour
+Dialogue: 0,0:00:48.59,0:00:49.85,Cap,,0,0,0,,{\k47}Johnson {\k20}Air {\k33}Force {\k27}Base
+Dialogue: 0,0:00:49.85,0:00:50.92,Cap,,0,0,0,,{\k13}in {\k60}Goldsboro {\k33}North
+Dialogue: 0,0:00:50.92,0:00:52.31,Cap,,0,0,0,,{\k53}Carolina {\k36}Eight {\k22}men {\k29}were
+Dialogue: 0,0:00:52.31,0:00:53.83,Cap,,0,0,0,,{\k43}aboard {\k30}The {\k79}aircraft
+Dialogue: 0,0:00:53.83,0:00:55.51,Cap,,0,0,0,,{\k89}commander {\k30}was {\k49}Major
+Dialogue: 0,0:00:55.51,0:00:57.07,Cap,,0,0,0,,{\k59}Walter {\k69}Tulloch {\k27}The
+Dialogue: 0,0:00:57.07,0:00:58.85,Cap,,0,0,0,,{\k53}sortie {\k27}was {\k62}routine {\k36}take
+Dialogue: 0,0:00:58.85,0:01:00.19,Cap,,0,0,0,,{\k27}off {\k27}fly {\k27}the {\k54}ladder
+Dialogue: 0,0:01:00.19,0:01:01.60,Cap,,0,0,0,,{\k53}refuel {\k36}come {\k36}home {\k16}Over
+Dialogue: 0,0:01:01.60,0:01:02.25,Cap,,0,0,0,,{\k20}South {\k33}Carolina {\k12}the
+Dialogue: 0,0:01:02.25,0:01:02.99,Cap,,0,0,0,,{\k24}bomber {\k12}met {\k8}a {\k25}tanker {\k8}to
+Dialogue: 0,0:01:02.99,0:01:04.44,Cap,,0,0,0,,{\k24}refuel {\k28}The {\k56}tanker {\k37}crew
+Dialogue: 0,0:01:04.44,0:01:06.20,Cap,,0,0,0,,{\k74}reported {\k9}a {\k37}fuel {\k37}leak {\k19}in
+Dialogue: 0,0:01:06.20,0:01:07.56,Cap,,0,0,0,,{\k28}the {\k46}right {\k37}wing {\k25}The
+Dialogue: 0,0:01:07.56,0:01:09.25,Cap,,0,0,0,,{\k84}refuelling {\k25}was {\k59}stopped
+Dialogue: 0,0:01:09.25,0:01:10.61,Cap,,0,0,0,,{\k25}and {\k25}the {\k59}problem {\k25}was
+Dialogue: 0,0:01:10.61,0:01:12.21,Cap,,0,0,0,,{\k68}reported {\k17}to {\k25}the {\k51}ground
+Dialogue: 0,0:01:12.21,0:01:13.22,Cap,,0,0,0,,{\k11}By {\k17}the {\k23}time {\k17}the {\k34}bomber
+Dialogue: 0,0:01:13.22,0:01:14.18,Cap,,0,0,0,,{\k39}reached {\k17}its {\k39}holding
+Dialogue: 0,0:01:14.18,0:01:15.19,Cap,,0,0,0,,{\k28}point {\k17}off {\k17}the {\k28}coast {\k11}it
+Dialogue: 0,0:01:15.19,0:01:16.20,Cap,,0,0,0,,{\k17}had {\k22}lost {\k34}thirty {\k28}seven
+Dialogue: 0,0:01:16.20,0:01:17.32,Cap,,0,0,0,,{\k45}thousand {\k34}pounds {\k11}of {\k22}fuel
+Dialogue: 0,0:01:17.32,0:01:19.48,Cap,,0,0,0,,{\k11}in {\k28}three {\k39}minutes {\k55}It {\k82}was
+Dialogue: 0,0:01:19.48,0:01:23.31,Cap,,0,0,0,,{\k109}told {\k55}to {\k109}come {\k109}home

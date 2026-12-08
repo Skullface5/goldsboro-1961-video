@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.51,Cap,,0,0,0,,{\k23}But {\k45}nobody {\k23}had {\k60}answered
+Dialogue: 0,0:00:01.51,0:00:02.95,Cap,,0,0,0,,{\k23}the {\k30}only {\k60}question {\k30}that
+Dialogue: 0,0:00:02.95,0:00:04.38,Cap,,0,0,0,,{\k60}mattered {\k23}how {\k38}close {\k23}had
+Dialogue: 0,0:00:04.38,0:00:05.60,Cap,,0,0,0,,{\k15}it {\k61}actually {\k30}been {\k16}In
+Dialogue: 0,0:00:05.60,0:00:06.99,Cap,,0,0,0,,{\k65}nineteen {\k41}sixty {\k25}two {\k8}a
+Dialogue: 0,0:00:06.99,0:00:08.54,Cap,,0,0,0,,{\k73}physicist {\k41}named {\k41}Ralph
+Dialogue: 0,0:00:08.54,0:00:10.01,Cap,,0,0,0,,{\k33}Lapp {\k25}who {\k24}had {\k49}worked {\k16}on
+Dialogue: 0,0:00:10.01,0:00:11.56,Cap,,0,0,0,,{\k24}the {\k73}Manhattan {\k57}Project
+Dialogue: 0,0:00:11.56,0:00:13.19,Cap,,0,0,0,,{\k73}published {\k8}a {\k33}book {\k49}called
+Dialogue: 0,0:00:13.19,0:00:14.60,Cap,,0,0,0,,{\k33}Kill {\k25}and {\k65}Overkill {\k9}In {\k9}it
+Dialogue: 0,0:00:14.60,0:00:15.44,Cap,,0,0,0,,{\k9}he {\k23}wrote {\k19}that {\k8}a {\k28}single
+Dialogue: 0,0:00:15.44,0:00:16.41,Cap,,0,0,0,,{\k28}switch {\k14}had {\k23}stood {\k33}between
+Dialogue: 0,0:00:16.41,0:00:17.30,Cap,,0,0,0,,{\k19}that {\k19}bomb {\k14}and {\k37}disaster
+Dialogue: 0,0:00:17.30,0:00:19.53,Cap,,0,0,0,,{\k105}Officials {\k70}denied {\k23}it {\k24}The
+Dialogue: 0,0:00:19.53,0:00:20.91,Cap,,0,0,0,,{\k41}local {\k41}paper {\k24}had {\k32}been
+Dialogue: 0,0:00:20.91,0:00:22.37,Cap,,0,0,0,,{\k32}told {\k24}the {\k57}weapons {\k32}were
+Dialogue: 0,0:00:22.37,0:00:24.00,Cap,,0,0,0,,{\k57}unarmed {\k24}and {\k32}that {\k24}was {\k24}the
+Dialogue: 0,0:00:24.00,0:00:25.31,Cap,,0,0,0,,{\k32}line {\k24}for {\k41}years {\k34}Seven
+Dialogue: 0,0:00:25.31,0:00:26.69,Cap,,0,0,0,,{\k35}years {\k34}later {\k14}in {\k55}nineteen
+Dialogue: 0,0:00:26.69,0:00:27.94,Cap,,0,0,0,,{\k35}sixty {\k28}nine {\k8}a {\k21}man {\k35}named
+Dialogue: 0,0:00:27.94,0:00:29.39,Cap,,0,0,0,,{\k41}Parker {\k34}Jones {\k28}read {\k41}Lapp's
+Dialogue: 0,0:00:29.39,0:00:30.48,Cap,,0,0,0,,{\k34}claim {\k34}Jones {\k20}ran {\k20}the
+Dialogue: 0,0:00:30.48,0:00:31.83,Cap,,0,0,0,,{\k48}nuclear {\k47}weapons {\k41}safety
+Dialogue: 0,0:00:31.83,0:00:33.21,Cap,,0,0,0,,{\k68}department {\k13}at {\k41}Sandia {\k16}He
+Dialogue: 0,0:00:33.21,0:00:34.28,Cap,,0,0,0,,{\k25}sat {\k33}down {\k41}wrote {\k8}a
+Dialogue: 0,0:00:34.28,0:00:35.99,Cap,,0,0,0,,{\k82}classified {\k33}memo {\k25}and {\k33}gave
+Dialogue: 0,0:00:35.99,0:00:37.38,Cap,,0,0,0,,{\k16}it {\k8}a {\k41}title {\k33}with {\k8}a {\k33}joke
+Dialogue: 0,0:00:37.38,0:00:38.44,Cap,,0,0,0,,{\k16}in {\k16}it {\k74}Goldsboro
+Dialogue: 0,0:00:38.44,0:00:39.67,Cap,,0,0,0,,{\k74}Revisited {\k16}or {\k25}How {\k8}I
+Dialogue: 0,0:00:39.67,0:00:41.30,Cap,,0,0,0,,{\k57}Learned {\k16}to {\k65}Mistrust {\k25}the
+Dialogue: 0,0:00:41.30,0:00:42.57,Cap,,0,0,0,,{\k8}H {\k33}Bomb {\k36}Jones {\k50}thought
+Dialogue: 0,0:00:42.57,0:00:44.02,Cap,,0,0,0,,{\k29}Lapp {\k22}had {\k29}been {\k43}sloppy {\k22}but
+Dialogue: 0,0:00:44.02,0:00:45.17,Cap,,0,0,0,,{\k14}he {\k22}did {\k22}not {\k58}disagree
+Dialogue: 0,0:00:45.17,0:00:46.68,Cap,,0,0,0,,{\k36}about {\k22}the {\k65}important {\k29}part
+Dialogue: 0,0:00:46.68,0:00:48.49,Cap,,0,0,0,,{\k29}One {\k57}simple {\k28}low {\k67}voltage
+Dialogue: 0,0:00:48.49,0:00:50.20,Cap,,0,0,0,,{\k57}switch {\k19}he {\k48}wrote {\k48}stood
+Dialogue: 0,0:00:50.20,0:00:51.73,Cap,,0,0,0,,{\k67}between {\k29}the {\k57}United
+Dialogue: 0,0:00:51.73,0:00:53.15,Cap,,0,0,0,,{\k57}States {\k29}and {\k10}a {\k48}major
+Dialogue: 0,0:00:53.15,0:00:54.88,Cap,,0,0,0,,{\k105}catastrophe {\k27}That {\k40}switch
+Dialogue: 0,0:00:54.88,0:00:56.22,Cap,,0,0,0,,{\k13}he {\k34}added {\k34}could {\k27}have {\k27}been
+Dialogue: 0,0:00:56.22,0:00:57.64,Cap,,0,0,0,,{\k47}shorted {\k13}by {\k13}an {\k67}electrical
+Dialogue: 0,0:00:57.64,0:00:59.92,Cap,,0,0,0,,{\k27}jolt {\k27}It {\k67}would {\k54}have {\k54}been
+Dialogue: 0,0:00:59.92,0:01:02.07,Cap,,0,0,0,,{\k40}bad {\k54}news {\k27}he {\k67}wrote {\k27}in
+Dialogue: 0,0:01:02.07,0:01:03.33,Cap,,0,0,0,,{\k80}spades {\k14}And {\k19}then {\k14}his
+Dialogue: 0,0:01:03.33,0:01:04.12,Cap,,0,0,0,,{\k46}conclusion {\k14}the {\k18}Mark
+Dialogue: 0,0:01:04.12,0:01:05.04,Cap,,0,0,0,,{\k28}thirty {\k19}nine {\k14}Mod {\k14}two {\k19}bomb
+Dialogue: 0,0:01:05.04,0:01:06.01,Cap,,0,0,0,,{\k14}did {\k14}not {\k32}possess {\k37}adequate
+Dialogue: 0,0:01:06.01,0:01:06.93,Cap,,0,0,0,,{\k28}safety {\k14}for {\k14}the {\k37}airborne
+Dialogue: 0,0:01:06.93,0:01:07.62,Cap,,0,0,0,,{\k23}alert {\k18}role {\k9}in {\k14}the {\k8}B
+Dialogue: 0,0:01:07.62,0:01:07.99,Cap,,0,0,0,,{\k23}fifty {\k14}two

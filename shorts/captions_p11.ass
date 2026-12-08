@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.49,Cap,,0,0,0,,{\k19}So {\k84}something {\k28}had {\k19}to
+Dialogue: 0,0:00:01.49,0:00:03.25,Cap,,0,0,0,,{\k56}change {\k46}about {\k28}the {\k46}bombs
+Dialogue: 0,0:00:03.25,0:00:04.72,Cap,,0,0,0,,{\k93}themselves {\k27}Inside {\k27}Sandia
+Dialogue: 0,0:00:04.72,0:00:05.67,Cap,,0,0,0,,{\k9}an {\k36}engineer {\k23}named {\k27}Robert
+Dialogue: 0,0:00:05.67,0:00:06.35,Cap,,0,0,0,,{\k36}Peurifoy {\k18}read {\k14}the
+Dialogue: 0,0:00:06.35,0:00:07.16,Cap,,0,0,0,,{\k36}accident {\k32}reports {\k14}and
+Dialogue: 0,0:00:07.16,0:00:07.88,Cap,,0,0,0,,{\k41}concluded {\k18}that {\k14}the
+Dialogue: 0,0:00:07.88,0:00:08.70,Cap,,0,0,0,,{\k32}country {\k13}was {\k27}living {\k9}on
+Dialogue: 0,0:00:08.70,0:00:09.55,Cap,,0,0,0,,{\k36}borrowed {\k18}time {\k31}The
+Dialogue: 0,0:00:09.55,0:00:11.31,Cap,,0,0,0,,{\k93}principle {\k21}he {\k31}and {\k31}his
+Dialogue: 0,0:00:11.31,0:00:13.28,Cap,,0,0,0,,{\k103}colleagues {\k62}argued {\k31}for
+Dialogue: 0,0:00:13.28,0:00:15.04,Cap,,0,0,0,,{\k31}was {\k62}simple {\k21}to {\k31}say {\k31}and
+Dialogue: 0,0:00:15.04,0:00:16.88,Cap,,0,0,0,,{\k41}hard {\k21}to {\k52}build {\k9}A {\k61}nuclear
+Dialogue: 0,0:00:16.88,0:00:18.63,Cap,,0,0,0,,{\k53}weapon {\k35}must {\k53}always {\k35}work
+Dialogue: 0,0:00:18.63,0:00:20.12,Cap,,0,0,0,,{\k35}when {\k18}it {\k17}is {\k61}ordered {\k17}to
+Dialogue: 0,0:00:20.12,0:00:21.70,Cap,,0,0,0,,{\k26}and {\k44}never {\k35}work {\k35}when {\k18}it
+Dialogue: 0,0:00:21.70,0:00:22.88,Cap,,0,0,0,,{\k18}is {\k26}not {\k53}Everything {\k21}that
+Dialogue: 0,0:00:22.88,0:00:23.78,Cap,,0,0,0,,{\k37}follows {\k21}from {\k21}that {\k11}is
+Dialogue: 0,0:00:23.78,0:00:24.85,Cap,,0,0,0,,{\k58}engineering {\k27}Strong {\k22}links
+Dialogue: 0,0:00:24.85,0:00:25.66,Cap,,0,0,0,,{\k18}that {\k18}only {\k27}unlock {\k18}when
+Dialogue: 0,0:00:25.66,0:00:26.15,Cap,,0,0,0,,{\k13}the {\k27}weapon {\k9}is
+Dialogue: 0,0:00:26.15,0:00:27.05,Cap,,0,0,0,,{\k54}deliberately {\k36}released
+Dialogue: 0,0:00:27.05,0:00:28.48,Cap,,0,0,0,,{\k34}Weak {\k42}links {\k34}that {\k34}fail
+Dialogue: 0,0:00:28.48,0:00:29.92,Cap,,0,0,0,,{\k51}safely {\k59}Devices {\k34}that
+Dialogue: 0,0:00:29.92,0:00:31.52,Cap,,0,0,0,,{\k42}sense {\k25}the {\k42}world {\k51}around
+Dialogue: 0,0:00:31.52,0:00:33.04,Cap,,0,0,0,,{\k34}them {\k25}and {\k50}refuse {\k17}to {\k25}arm
+Dialogue: 0,0:00:33.04,0:00:34.30,Cap,,0,0,0,,{\k17}in {\k8}a {\k42}crash {\k17}or {\k8}a {\k34}fire
+Dialogue: 0,0:00:34.30,0:00:35.36,Cap,,0,0,0,,{\k59}Explosives {\k23}that {\k24}burn
+Dialogue: 0,0:00:35.36,0:00:36.47,Cap,,0,0,0,,{\k41}instead {\k12}of {\k59}detonating
+Dialogue: 0,0:00:36.47,0:00:37.85,Cap,,0,0,0,,{\k23}The {\k61}argument {\k23}was {\k31}made
+Dialogue: 0,0:00:37.85,0:00:39.45,Cap,,0,0,0,,{\k46}inside {\k23}the {\k92}laboratories
+Dialogue: 0,0:00:39.45,0:00:40.91,Cap,,0,0,0,,{\k31}from {\k23}the {\k31}late {\k61}nineteen
+Dialogue: 0,0:00:40.91,0:00:42.13,Cap,,0,0,0,,{\k53}sixties {\k23}and {\k15}it {\k31}took
+Dialogue: 0,0:00:42.13,0:00:43.36,Cap,,0,0,0,,{\k38}until {\k23}the {\k61}nineteen
+Dialogue: 0,0:00:43.36,0:00:44.73,Cap,,0,0,0,,{\k61}eighties {\k23}and {\k8}a {\k46}chance
+Dialogue: 0,0:00:44.73,0:00:46.19,Cap,,0,0,0,,{\k61}briefing {\k15}to {\k8}a {\k61}visiting
+Dialogue: 0,0:00:46.19,0:00:47.79,Cap,,0,0,0,,{\k54}senator {\k38}named {\k31}John {\k38}Glenn
+Dialogue: 0,0:00:47.79,0:00:49.32,Cap,,0,0,0,,{\k46}before {\k23}the {\k61}standard {\k23}was
+Dialogue: 0,0:00:49.32,0:00:50.85,Cap,,0,0,0,,{\k46}forced {\k46}across {\k23}the {\k38}whole
+Dialogue: 0,0:00:50.85,0:00:52.07,Cap,,0,0,0,,{\k69}stockpile {\k8}A {\k46}modern
+Dialogue: 0,0:00:52.07,0:00:53.29,Cap,,0,0,0,,{\k46}weapon {\k15}is {\k15}by {\k46}design
+Dialogue: 0,0:00:53.29,0:00:54.73,Cap,,0,0,0,,{\k38}inert {\k38}until {\k15}it {\k23}has {\k30}been
+Dialogue: 0,0:00:54.73,0:00:56.25,Cap,,0,0,0,,{\k53}through {\k8}a {\k61}sequence {\k30}that
+Dialogue: 0,0:00:56.25,0:00:57.62,Cap,,0,0,0,,{\k15}no {\k38}crash {\k15}no {\k30}fire {\k23}and {\k15}no
+Dialogue: 0,0:00:57.62,0:00:59.08,Cap,,0,0,0,,{\k30}drop {\k23}can {\k68}reproduce {\k24}The
+Dialogue: 0,0:00:59.08,0:01:00.50,Cap,,0,0,0,,{\k32}bomb {\k32}that {\k32}fell {\k16}at {\k32}Faro
+Dialogue: 0,0:01:00.50,0:01:02.01,Cap,,0,0,0,,{\k24}was {\k40}built {\k48}before {\k24}any {\k16}of
+Dialogue: 0,0:01:02.01,0:01:03.54,Cap,,0,0,0,,{\k16}it {\k26}Two {\k69}hydrogen {\k43}bombs
+Dialogue: 0,0:01:03.54,0:01:05.18,Cap,,0,0,0,,{\k34}fell {\k17}on {\k43}North {\k69}Carolina
+Dialogue: 0,0:01:05.18,0:01:06.72,Cap,,0,0,0,,{\k17}in {\k69}nineteen {\k43}sixty {\k26}one
+Dialogue: 0,0:01:06.72,0:01:08.13,Cap,,0,0,0,,{\k25}One {\k50}switch {\k33}kept {\k33}them
+Dialogue: 0,0:01:08.13,0:01:09.12,Cap,,0,0,0,,{\k33}from {\k41}going {\k25}off
+Dialogue: 0,0:01:09.12,0:01:10.44,Cap,,0,0,0,,{\k73}Everything {\k29}else {\k29}that
+Dialogue: 0,0:01:10.44,0:01:12.25,Cap,,0,0,0,,{\k37}night {\k44}failed {\k34}The {\k67}switch
+Dialogue: 0,0:01:12.25,0:01:14.60,Cap,,0,0,0,,{\k89}survives {\k22}in {\k11}a {\k112}photograph
+Dialogue: 0,0:01:14.60,0:01:16.83,Cap,,0,0,0,,{\k45}bent {\k89}scorched {\k89}ordinary
+Dialogue: 0,0:01:16.83,0:01:17.89,Cap,,0,0,0,,{\k20}And {\k13}in {\k33}Wayne {\k40}County
+Dialogue: 0,0:01:17.89,0:01:19.22,Cap,,0,0,0,,{\k33}North {\k53}Carolina {\k33}there {\k13}is
+Dialogue: 0,0:01:19.22,0:01:20.49,Cap,,0,0,0,,{\k33}still {\k8}a {\k33}patch {\k13}of {\k40}ground
+Dialogue: 0,0:01:20.49,0:01:21.82,Cap,,0,0,0,,{\k33}where {\k40}nobody {\k13}is {\k47}allowed
+Dialogue: 0,0:01:21.82,0:01:23.50,Cap,,0,0,0,,{\k13}to {\k20}dig {\k39}That {\k19}is {\k29}how {\k48}close
+Dialogue: 0,0:01:23.50,0:01:25.34,Cap,,0,0,0,,{\k19}it {\k29}was {\k29}and {\k29}how {\k58}little {\k19}of
+Dialogue: 0,0:01:25.34,0:01:26.98,Cap,,0,0,0,,{\k19}it {\k29}you {\k39}were {\k39}ever {\k39}told

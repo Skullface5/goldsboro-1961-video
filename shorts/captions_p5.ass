@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.36,Cap,,0,0,0,,{\k23}The {\k45}change {\k23}was {\k45}policy
+Dialogue: 0,0:00:01.36,0:00:02.72,Cap,,0,0,0,,{\k23}not {\k61}accident {\k8}a {\k45}bomber
+Dialogue: 0,0:00:02.72,0:00:04.23,Cap,,0,0,0,,{\k30}that {\k23}has {\k15}to {\k15}be {\k68}assembled
+Dialogue: 0,0:00:04.23,0:00:05.52,Cap,,0,0,0,,{\k15}in {\k23}the {\k23}air {\k15}is {\k8}a {\k45}bomber
+Dialogue: 0,0:00:05.52,0:00:07.02,Cap,,0,0,0,,{\k30}that {\k23}may {\k38}never {\k45}arrive {\k14}On
+Dialogue: 0,0:00:07.02,0:00:08.43,Cap,,0,0,0,,{\k21}the {\k42}second {\k28}bomb {\k35}three {\k14}of
+Dialogue: 0,0:00:08.43,0:00:09.35,Cap,,0,0,0,,{\k21}the {\k28}four {\k42}safety
+Dialogue: 0,0:00:09.35,0:00:10.64,Cap,,0,0,0,,{\k71}mechanisms {\k42}failed {\k16}On
+Dialogue: 0,0:00:10.64,0:00:12.20,Cap,,0,0,0,,{\k49}impact {\k8}a {\k49}firing {\k49}signal
+Dialogue: 0,0:00:12.20,0:00:13.76,Cap,,0,0,0,,{\k25}was {\k33}sent {\k16}to {\k25}the {\k57}nuclear
+Dialogue: 0,0:00:13.76,0:00:15.19,Cap,,0,0,0,,{\k33}core {\k25}One {\k51}switch {\k8}a {\k25}low
+Dialogue: 0,0:00:15.19,0:00:16.71,Cap,,0,0,0,,{\k59}voltage {\k51}switch {\k17}in {\k25}the
+Dialogue: 0,0:00:16.71,0:00:18.39,Cap,,0,0,0,,{\k51}arming {\k59}circuit {\k59}stopped
+Dialogue: 0,0:00:18.39,0:00:19.52,Cap,,0,0,0,,{\k17}it {\k51}Engineers {\k11}at {\k34}Sandia
+Dialogue: 0,0:00:19.52,0:00:20.49,Cap,,0,0,0,,{\k17}the {\k57}laboratory {\k23}that
+Dialogue: 0,0:00:20.49,0:00:21.51,Cap,,0,0,0,,{\k40}designs {\k17}the {\k34}safety {\k11}of
+Dialogue: 0,0:00:21.51,0:00:22.75,Cap,,0,0,0,,{\k45}American {\k40}nuclear {\k40}weapons
+Dialogue: 0,0:00:22.75,0:00:23.83,Cap,,0,0,0,,{\k34}judged {\k11}at {\k17}the {\k23}time {\k23}that
+Dialogue: 0,0:00:23.83,0:00:24.68,Cap,,0,0,0,,{\k11}it {\k17}was {\k45}credible {\k11}to
+Dialogue: 0,0:00:24.68,0:00:25.75,Cap,,0,0,0,,{\k40}imagine {\k57}conditions {\k11}in
+Dialogue: 0,0:00:25.75,0:00:26.83,Cap,,0,0,0,,{\k28}which {\k23}that {\k23}last {\k34}switch
+Dialogue: 0,0:00:26.83,0:00:27.85,Cap,,0,0,0,,{\k28}could {\k23}have {\k34}closed {\k17}too
+Dialogue: 0,0:00:27.85,0:00:29.34,Cap,,0,0,0,,{\k33}Each {\k33}bomb {\k25}was {\k41}rated {\k17}at
+Dialogue: 0,0:00:29.34,0:00:31.00,Cap,,0,0,0,,{\k41}about {\k41}three {\k41}point {\k41}eight
+Dialogue: 0,0:00:31.00,0:00:32.37,Cap,,0,0,0,,{\k66}megatons {\k22}That {\k11}is {\k38}roughly
+Dialogue: 0,0:00:32.37,0:00:33.35,Cap,,0,0,0,,{\k16}two {\k38}hundred {\k16}and {\k27}sixty
+Dialogue: 0,0:00:33.35,0:00:34.17,Cap,,0,0,0,,{\k27}times {\k16}the {\k27}yield {\k11}of
+Dialogue: 0,0:00:34.17,0:00:35.58,Cap,,0,0,0,,{\k49}Hiroshima {\k8}A {\k83}detonation
+Dialogue: 0,0:00:35.58,0:00:36.74,Cap,,0,0,0,,{\k42}there {\k42}would {\k33}have
+Dialogue: 0,0:00:36.74,0:00:38.41,Cap,,0,0,0,,{\k67}levelled {\k50}houses {\k50}within
+Dialogue: 0,0:00:38.41,0:00:39.91,Cap,,0,0,0,,{\k33}five {\k42}miles {\k25}and {\k50}caused
+Dialogue: 0,0:00:39.91,0:00:41.41,Cap,,0,0,0,,{\k42}third {\k50}degree {\k42}burns {\k17}at
+Dialogue: 0,0:00:41.41,0:00:42.76,Cap,,0,0,0,,{\k33}nine {\k42}miles {\k60}Fallout
+Dialogue: 0,0:00:42.76,0:00:44.30,Cap,,0,0,0,,{\k77}depending {\k17}on {\k26}the {\k34}wind
+Dialogue: 0,0:00:44.30,0:00:45.67,Cap,,0,0,0,,{\k43}could {\k34}have {\k60}reached
+Dialogue: 0,0:00:45.67,0:00:47.30,Cap,,0,0,0,,{\k86}Washington {\k77}Baltimore
+Dialogue: 0,0:00:47.30,0:00:48.84,Cap,,0,0,0,,{\k103}Philadelphia {\k26}and {\k26}New
+Dialogue: 0,0:00:48.84,0:00:50.21,Cap,,0,0,0,,{\k34}York {\k48}Instead {\k21}the {\k34}first
+Dialogue: 0,0:00:50.21,0:00:51.45,Cap,,0,0,0,,{\k27}bomb {\k28}hung {\k14}in {\k8}a {\k28}tree {\k21}and
+Dialogue: 0,0:00:51.45,0:00:52.62,Cap,,0,0,0,,{\k21}the {\k41}second {\k21}lay {\k14}in {\k21}the
+Dialogue: 0,0:00:52.62,0:00:53.66,Cap,,0,0,0,,{\k21}mud {\k14}of {\k8}a {\k34}field {\k28}that
+Dialogue: 0,0:00:53.66,0:00:54.76,Cap,,0,0,0,,{\k55}belonged {\k14}to {\k41}people
+Dialogue: 0,0:00:54.76,0:00:55.79,Cap,,0,0,0,,{\k41}nobody {\k21}had {\k41}warned

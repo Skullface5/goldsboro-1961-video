@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.51,Cap,,0,0,0,,{\k20}All {\k62}explosive {\k69}components
+Dialogue: 0,0:00:01.51,0:00:02.67,Cap,,0,0,0,,{\k20}had {\k27}been {\k48}removed {\k20}and
+Dialogue: 0,0:00:02.67,0:00:04.04,Cap,,0,0,0,,{\k48}further {\k55}recovery {\k20}was {\k14}in
+Dialogue: 0,0:00:04.04,0:00:04.79,Cap,,0,0,0,,{\k21}its {\k34}words {\k20}not
+Dialogue: 0,0:00:04.79,0:00:06.16,Cap,,0,0,0,,{\k82}economically {\k55}feasible
+Dialogue: 0,0:00:06.16,0:00:07.51,Cap,,0,0,0,,{\k52}Through {\k23}the {\k45}spring {\k15}it
+Dialogue: 0,0:00:07.51,0:00:09.01,Cap,,0,0,0,,{\k22}had {\k38}first {\k45}denied {\k30}that {\k15}it
+Dialogue: 0,0:00:09.01,0:00:10.43,Cap,,0,0,0,,{\k22}was {\k52}digging {\k23}for {\k8}a {\k38}piece
+Dialogue: 0,0:00:10.43,0:00:11.63,Cap,,0,0,0,,{\k15}of {\k22}the {\k45}weapon {\k15}at {\k22}all
+Dialogue: 0,0:00:11.63,0:00:12.83,Cap,,0,0,0,,{\k30}then {\k68}confirmed {\k22}the
+Dialogue: 0,0:00:12.83,0:00:14.26,Cap,,0,0,0,,{\k45}search {\k8}a {\k52}portion {\k15}of {\k23}the
+Dialogue: 0,0:00:14.26,0:00:15.68,Cap,,0,0,0,,{\k30}bomb {\k45}buried {\k30}deep {\k30}near {\k8}a
+Dialogue: 0,0:00:15.68,0:00:17.33,Cap,,0,0,0,,{\k75}crossroads {\k45}called {\k45}Eureka
+Dialogue: 0,0:00:17.33,0:00:19.26,Cap,,0,0,0,,{\k29}The {\k48}local {\k48}paper {\k67}printed
+Dialogue: 0,0:00:19.26,0:00:20.99,Cap,,0,0,0,,{\k29}the {\k77}official {\k39}line {\k29}and
+Dialogue: 0,0:00:20.99,0:00:22.42,Cap,,0,0,0,,{\k29}the {\k58}crater {\k19}One {\k25}part {\k12}of
+Dialogue: 0,0:00:22.42,0:00:23.54,Cap,,0,0,0,,{\k19}the {\k37}weapon {\k19}was {\k25}left {\k12}in
+Dialogue: 0,0:00:23.54,0:00:24.84,Cap,,0,0,0,,{\k19}the {\k37}ground {\k19}the {\k56}secondary
+Dialogue: 0,0:00:24.84,0:00:26.14,Cap,,0,0,0,,{\k19}the {\k81}thermonuclear {\k31}stage
+Dialogue: 0,0:00:26.14,0:00:27.59,Cap,,0,0,0,,{\k15}It {\k23}was {\k61}believed {\k15}to {\k31}have
+Dialogue: 0,0:00:27.59,0:00:29.12,Cap,,0,0,0,,{\k31}gone {\k31}down {\k31}into {\k23}the {\k38}water
+Dialogue: 0,0:00:29.12,0:00:30.37,Cap,,0,0,0,,{\k38}table {\k20}The {\k67}government
+Dialogue: 0,0:00:30.37,0:00:31.69,Cap,,0,0,0,,{\k40}bought {\k27}part {\k13}of {\k20}the {\k33}field
+Dialogue: 0,0:00:31.69,0:00:32.96,Cap,,0,0,0,,{\k20}and {\k27}kept {\k13}an {\k53}easement {\k13}on
+Dialogue: 0,0:00:32.96,0:00:34.09,Cap,,0,0,0,,{\k13}it {\k8}a {\k33}legal {\k33}right {\k27}that
+Dialogue: 0,0:00:34.09,0:00:35.29,Cap,,0,0,0,,{\k33}stops {\k40}anyone {\k47}digging
+Dialogue: 0,0:00:35.29,0:00:36.79,Cap,,0,0,0,,{\k33}there {\k25}The {\k33}site {\k42}today {\k17}is
+Dialogue: 0,0:00:36.79,0:00:38.20,Cap,,0,0,0,,{\k8}a {\k75}disturbed {\k42}patch {\k17}of
+Dialogue: 0,0:00:38.20,0:00:39.53,Cap,,0,0,0,,{\k67}farmland {\k42}about {\k25}two
+Dialogue: 0,0:00:39.53,0:00:41.11,Cap,,0,0,0,,{\k58}hundred {\k25}and {\k42}fifty {\k33}feet
+Dialogue: 0,0:00:41.11,0:00:42.44,Cap,,0,0,0,,{\k42}north {\k17}of {\k8}a {\k50}circle {\k17}of
+Dialogue: 0,0:00:42.44,0:00:44.02,Cap,,0,0,0,,{\k42}trees {\k33}that {\k42}marks {\k17}an {\k25}old
+Dialogue: 0,0:00:44.02,0:00:45.67,Cap,,0,0,0,,{\k75}graveyard {\k90}Groundwater
+Dialogue: 0,0:00:45.67,0:00:47.15,Cap,,0,0,0,,{\k41}tests {\k25}run {\k17}by {\k25}the {\k41}state
+Dialogue: 0,0:00:47.15,0:00:48.71,Cap,,0,0,0,,{\k25}for {\k57}decades {\k33}have {\k41}never
+Dialogue: 0,0:00:48.71,0:00:50.41,Cap,,0,0,0,,{\k41}found {\k107}contamination {\k22}The
+Dialogue: 0,0:00:50.41,0:00:51.74,Cap,,0,0,0,,{\k44}crater {\k22}was {\k44}closed {\k22}and
+Dialogue: 0,0:00:51.74,0:00:53.08,Cap,,0,0,0,,{\k22}the {\k37}field {\k30}went {\k30}back {\k15}to
+Dialogue: 0,0:00:53.08,0:00:54.57,Cap,,0,0,0,,{\k37}being {\k8}a {\k37}field {\k23}But {\k45}nobody
+Dialogue: 0,0:00:54.57,0:00:55.93,Cap,,0,0,0,,{\k23}had {\k60}answered {\k23}the {\k30}only
+Dialogue: 0,0:00:55.93,0:00:57.44,Cap,,0,0,0,,{\k60}question {\k30}that {\k60}mattered
+Dialogue: 0,0:00:57.44,0:00:58.42,Cap,,0,0,0,,{\k23}how {\k38}close {\k23}had {\k15}it
+Dialogue: 0,0:00:58.42,0:00:59.33,Cap,,0,0,0,,{\k61}actually {\k30}been

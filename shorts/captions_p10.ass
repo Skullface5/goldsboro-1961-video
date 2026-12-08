@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.95,Cap,,0,0,0,,{\k22}If {\k33}one {\k43}bomb {\k54}could {\k43}come
+Dialogue: 0,0:00:01.95,0:00:04.11,Cap,,0,0,0,,{\k43}that {\k54}close {\k43}what {\k43}were {\k33}the
+Dialogue: 0,0:00:04.11,0:00:05.69,Cap,,0,0,0,,{\k65}others {\k43}like {\k50}Goldsboro
+Dialogue: 0,0:00:05.69,0:00:06.74,Cap,,0,0,0,,{\k17}was {\k17}not {\k17}the {\k28}first {\k17}and {\k11}it
+Dialogue: 0,0:00:06.74,0:00:07.78,Cap,,0,0,0,,{\k17}was {\k17}not {\k17}the {\k22}last {\k13}It {\k19}was
+Dialogue: 0,0:00:07.78,0:00:08.68,Cap,,0,0,0,,{\k19}the {\k19}one {\k32}where {\k19}the
+Dialogue: 0,0:00:08.68,0:00:10.08,Cap,,0,0,0,,{\k58}paperwork {\k45}finally {\k38}proved
+Dialogue: 0,0:00:10.08,0:00:11.46,Cap,,0,0,0,,{\k19}the {\k38}danger {\k36}Five {\k45}years
+Dialogue: 0,0:00:11.46,0:00:12.71,Cap,,0,0,0,,{\k62}earlier {\k18}in {\k45}March
+Dialogue: 0,0:00:12.71,0:00:14.41,Cap,,0,0,0,,{\k71}nineteen {\k45}fifty {\k45}eight {\k9}a
+Dialogue: 0,0:00:14.41,0:00:15.75,Cap,,0,0,0,,{\k53}bomber {\k36}over {\k45}South
+Dialogue: 0,0:00:15.75,0:00:17.44,Cap,,0,0,0,,{\k71}Carolina {\k27}had {\k62}dropped {\k9}a
+Dialogue: 0,0:00:17.44,0:00:18.87,Cap,,0,0,0,,{\k36}Mark {\k27}six {\k36}bomb {\k18}on {\k27}the
+Dialogue: 0,0:00:18.87,0:00:20.57,Cap,,0,0,0,,{\k45}Gregg {\k71}family's {\k36}farm {\k18}at
+Dialogue: 0,0:00:20.57,0:00:21.54,Cap,,0,0,0,,{\k36}Mars {\k45}Bluff {\k17}Its
+Dialogue: 0,0:00:21.54,0:00:22.83,Cap,,0,0,0,,{\k70}conventional {\k58}explosives
+Dialogue: 0,0:00:22.83,0:00:23.82,Cap,,0,0,0,,{\k52}detonated {\k18}and {\k23}blew {\k8}a
+Dialogue: 0,0:00:23.82,0:00:25.04,Cap,,0,0,0,,{\k35}crater {\k41}seventy {\k23}feet {\k23}wide
+Dialogue: 0,0:00:25.04,0:00:26.24,Cap,,0,0,0,,{\k12}in {\k17}the {\k23}yard {\k25}The {\k42}house
+Dialogue: 0,0:00:26.24,0:00:27.76,Cap,,0,0,0,,{\k25}was {\k76}destroyed {\k25}and {\k25}the
+Dialogue: 0,0:00:27.76,0:00:29.36,Cap,,0,0,0,,{\k50}family {\k25}was {\k59}injured {\k25}but
+Dialogue: 0,0:00:29.36,0:00:31.13,Cap,,0,0,0,,{\k50}nobody {\k34}died {\k59}because {\k34}that
+Dialogue: 0,0:00:31.13,0:00:32.81,Cap,,0,0,0,,{\k51}bomb's {\k59}nuclear {\k34}core {\k25}had
+Dialogue: 0,0:00:32.81,0:00:34.50,Cap,,0,0,0,,{\k34}been {\k50}stored {\k84}separately
+Dialogue: 0,0:00:34.50,0:00:35.91,Cap,,0,0,0,,{\k17}on {\k25}the {\k67}aircraft {\k13}It {\k19}was
+Dialogue: 0,0:00:35.91,0:00:37.19,Cap,,0,0,0,,{\k19}not {\k39}inside {\k19}the {\k39}weapon {\k11}By
+Dialogue: 0,0:00:37.19,0:00:38.03,Cap,,0,0,0,,{\k42}nineteen {\k26}sixty {\k16}one
+Dialogue: 0,0:00:38.03,0:00:39.10,Cap,,0,0,0,,{\k32}sealed {\k21}pits {\k16}had {\k37}removed
+Dialogue: 0,0:00:39.10,0:00:40.64,Cap,,0,0,0,,{\k21}that {\k53}protection {\k40}And {\k40}the
+Dialogue: 0,0:00:40.64,0:00:43.17,Cap,,0,0,0,,{\k120}accidents {\k53}kept {\k80}coming
+Dialogue: 0,0:00:43.17,0:00:44.07,Cap,,0,0,0,,{\k19}Two {\k39}months {\k32}after
+Dialogue: 0,0:00:44.07,0:00:45.17,Cap,,0,0,0,,{\k58}Goldsboro {\k45}another {\k8}B
+Dialogue: 0,0:00:45.17,0:00:46.46,Cap,,0,0,0,,{\k32}fifty {\k19}two {\k26}went {\k26}down {\k26}near
+Dialogue: 0,0:00:46.46,0:00:47.62,Cap,,0,0,0,,{\k26}Yuba {\k26}City {\k64}California
+Dialogue: 0,0:00:47.62,0:00:48.90,Cap,,0,0,0,,{\k51}throwing {\k19}two {\k13}of {\k19}the {\k26}same
+Dialogue: 0,0:00:48.90,0:00:50.13,Cap,,0,0,0,,{\k39}sealed {\k19}pit {\k26}Mark {\k39}thirty
+Dialogue: 0,0:00:50.13,0:00:50.97,Cap,,0,0,0,,{\k32}nines {\k19}out {\k13}of {\k19}the
+Dialogue: 0,0:00:50.97,0:00:52.22,Cap,,0,0,0,,{\k51}wreckage {\k15}In {\k59}nineteen
+Dialogue: 0,0:00:52.22,0:00:53.32,Cap,,0,0,0,,{\k37}sixty {\k22}six {\k8}a {\k44}bomber
+Dialogue: 0,0:00:53.32,0:00:54.87,Cap,,0,0,0,,{\k59}collided {\k30}with {\k22}its {\k44}tanker
+Dialogue: 0,0:00:54.87,0:00:56.04,Cap,,0,0,0,,{\k30}over {\k37}Spain {\k22}and {\k29}four
+Dialogue: 0,0:00:56.04,0:00:57.52,Cap,,0,0,0,,{\k37}bombs {\k29}came {\k30}down {\k44}around {\k8}a
+Dialogue: 0,0:00:57.52,0:00:58.99,Cap,,0,0,0,,{\k52}fishing {\k51}village {\k44}called
+Dialogue: 0,0:00:58.99,0:01:00.46,Cap,,0,0,0,,{\k66}Palomares {\k37}three {\k44}landed
+Dialogue: 0,0:01:00.46,0:01:01.72,Cap,,0,0,0,,{\k15}on {\k22}dry {\k44}ground {\k22}and {\k22}one
+Dialogue: 0,0:01:01.72,0:01:02.97,Cap,,0,0,0,,{\k29}went {\k29}into {\k22}the {\k22}sea {\k22}and
+Dialogue: 0,0:01:02.97,0:01:04.44,Cap,,0,0,0,,{\k29}took {\k44}eighty {\k29}days {\k15}to {\k30}find
+Dialogue: 0,0:01:04.44,0:01:05.78,Cap,,0,0,0,,{\k13}In {\k54}nineteen {\k34}sixty {\k34}eight
+Dialogue: 0,0:01:05.78,0:01:06.93,Cap,,0,0,0,,{\k8}a {\k40}bomber {\k40}caught {\k27}fire
+Dialogue: 0,0:01:06.93,0:01:08.00,Cap,,0,0,0,,{\k27}over {\k61}Greenland {\k20}and
+Dialogue: 0,0:01:08.00,0:01:09.21,Cap,,0,0,0,,{\k60}scattered {\k61}plutonium
+Dialogue: 0,0:01:09.21,0:01:10.49,Cap,,0,0,0,,{\k40}across {\k20}the {\k20}ice {\k13}at {\k34}Thule
+Dialogue: 0,0:01:10.49,0:01:12.04,Cap,,0,0,0,,{\k29}The {\k49}clean {\k19}up {\k58}lasted
+Dialogue: 0,0:01:12.04,0:01:13.52,Cap,,0,0,0,,{\k58}months {\k28}That {\k41}winter {\k21}the
+Dialogue: 0,0:01:13.52,0:01:15.04,Cap,,0,0,0,,{\k55}airborne {\k35}alert {\k62}programme
+Dialogue: 0,0:01:15.04,0:01:16.36,Cap,,0,0,0,,{\k21}was {\k62}cancelled {\k49}Twenty
+Dialogue: 0,0:01:16.36,0:01:18.00,Cap,,0,0,0,,{\k41}years {\k16}of {\k49}flying {\k57}nuclear
+Dialogue: 0,0:01:18.00,0:01:19.71,Cap,,0,0,0,,{\k57}weapons {\k49}around {\k25}the {\k41}clock
+Dialogue: 0,0:01:19.71,0:01:21.35,Cap,,0,0,0,,{\k25}had {\k65}produced {\k8}a {\k33}list {\k33}long
+Dialogue: 0,0:01:21.35,0:01:22.54,Cap,,0,0,0,,{\k49}enough {\k16}to {\k25}end {\k16}it {\k13}The
+Dialogue: 0,0:01:22.54,0:01:23.39,Cap,,0,0,0,,{\k22}bombs {\k9}of {\k27}course {\k13}did {\k13}not
+Dialogue: 0,0:01:23.39,0:01:24.96,Cap,,0,0,0,,{\k9}go {\k18}away {\k19}So {\k84}something {\k28}had
+Dialogue: 0,0:01:24.96,0:01:26.45,Cap,,0,0,0,,{\k19}to {\k56}change {\k46}about {\k28}the
+Dialogue: 0,0:01:26.45,0:01:27.84,Cap,,0,0,0,,{\k46}bombs {\k93}themselves

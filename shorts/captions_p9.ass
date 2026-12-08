@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,64,&H00F2E6D2,&H0046272B,&H00120A08,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,70,70,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.92,Cap,,0,0,0,,{\k14}And {\k19}then {\k14}his {\k46}conclusion
+Dialogue: 0,0:00:00.92,0:00:01.85,Cap,,0,0,0,,{\k14}the {\k18}Mark {\k28}thirty {\k19}nine {\k14}Mod
+Dialogue: 0,0:00:01.85,0:00:02.77,Cap,,0,0,0,,{\k14}two {\k19}bomb {\k14}did {\k14}not {\k32}possess
+Dialogue: 0,0:00:02.77,0:00:03.69,Cap,,0,0,0,,{\k37}adequate {\k28}safety {\k14}for {\k14}the
+Dialogue: 0,0:00:03.69,0:00:04.57,Cap,,0,0,0,,{\k37}airborne {\k23}alert {\k18}role {\k9}in
+Dialogue: 0,0:00:04.57,0:00:05.75,Cap,,0,0,0,,{\k14}the {\k8}B {\k23}fifty {\k14}two {\k18}In {\k45}plain
+Dialogue: 0,0:00:05.75,0:00:07.29,Cap,,0,0,0,,{\k72}language {\k27}the {\k54}weapon
+Dialogue: 0,0:00:07.29,0:00:09.01,Cap,,0,0,0,,{\k54}should {\k45}never {\k36}have {\k36}been
+Dialogue: 0,0:00:09.01,0:00:10.72,Cap,,0,0,0,,{\k63}carried {\k36}over {\k72}American
+Dialogue: 0,0:00:10.72,0:00:12.53,Cap,,0,0,0,,{\k45}towns {\k18}in {\k36}that {\k81}condition
+Dialogue: 0,0:00:12.53,0:00:13.69,Cap,,0,0,0,,{\k22}The {\k29}memo {\k29}went {\k29}into {\k8}a
+Dialogue: 0,0:00:13.69,0:00:15.00,Cap,,0,0,0,,{\k29}file {\k22}and {\k44}stayed {\k36}there
+Dialogue: 0,0:00:15.00,0:00:16.41,Cap,,0,0,0,,{\k22}for {\k36}forty {\k29}four {\k36}years {\k17}In
+Dialogue: 0,0:00:16.41,0:00:17.85,Cap,,0,0,0,,{\k51}twenty {\k68}thirteen {\k25}the
+Dialogue: 0,0:00:17.85,0:00:19.04,Cap,,0,0,0,,{\k85}journalist {\k34}Eric
+Dialogue: 0,0:00:19.04,0:00:20.65,Cap,,0,0,0,,{\k76}Schlosser {\k68}obtained {\k17}it
+Dialogue: 0,0:00:20.65,0:00:22.09,Cap,,0,0,0,,{\k42}under {\k25}the {\k59}Freedom {\k17}of
+Dialogue: 0,0:00:22.09,0:00:23.78,Cap,,0,0,0,,{\k93}Information {\k25}Act {\k25}and {\k25}the
+Dialogue: 0,0:00:23.78,0:00:25.53,Cap,,0,0,0,,{\k68}Guardian {\k76}published {\k17}it {\k14}It
+Dialogue: 0,0:00:25.53,0:00:26.97,Cap,,0,0,0,,{\k21}was {\k21}the {\k34}first {\k69}conclusive
+Dialogue: 0,0:00:26.97,0:00:28.27,Cap,,0,0,0,,{\k41}public {\k55}evidence {\k14}of {\k21}how
+Dialogue: 0,0:00:28.27,0:00:29.51,Cap,,0,0,0,,{\k34}close {\k21}the {\k48}country {\k21}had
+Dialogue: 0,0:00:29.51,0:00:30.45,Cap,,0,0,0,,{\k27}come {\k49}Sandia's {\k18}own
+Dialogue: 0,0:00:30.45,0:00:31.62,Cap,,0,0,0,,{\k55}engineers {\k18}had {\k43}flagged
+Dialogue: 0,0:00:31.62,0:00:32.90,Cap,,0,0,0,,{\k18}the {\k43}problem {\k37}within {\k31}weeks
+Dialogue: 0,0:00:32.90,0:00:33.69,Cap,,0,0,0,,{\k12}of {\k18}the {\k31}crash {\k12}in {\k8}a
+Dialogue: 0,0:00:33.69,0:00:34.98,Cap,,0,0,0,,{\k49}February {\k49}nineteen {\k31}sixty
+Dialogue: 0,0:00:34.98,0:00:36.14,Cap,,0,0,0,,{\k18}one {\k49}analysis {\k12}of {\k18}the {\k18}two
+Dialogue: 0,0:00:36.14,0:00:37.48,Cap,,0,0,0,,{\k43}weapons {\k91}Schlosser's
+Dialogue: 0,0:00:37.48,0:00:38.64,Cap,,0,0,0,,{\k66}research {\k25}put {\k25}the
+Dialogue: 0,0:00:38.64,0:00:39.97,Cap,,0,0,0,,{\k66}accident {\k17}in {\k8}a {\k41}wider
+Dialogue: 0,0:00:39.97,0:00:41.38,Cap,,0,0,0,,{\k41}frame {\k17}at {\k41}least {\k41}seven
+Dialogue: 0,0:00:41.38,0:00:42.87,Cap,,0,0,0,,{\k58}hundred {\k91}significant
+Dialogue: 0,0:00:42.87,0:00:44.61,Cap,,0,0,0,,{\k75}accidents {\k25}and {\k75}incidents
+Dialogue: 0,0:00:44.61,0:00:46.43,Cap,,0,0,0,,{\k75}involving {\k50}twelve {\k58}hundred
+Dialogue: 0,0:00:46.43,0:00:47.67,Cap,,0,0,0,,{\k25}and {\k41}fifty {\k58}nuclear
+Dialogue: 0,0:00:47.67,0:00:49.50,Cap,,0,0,0,,{\k58}weapons {\k58}between {\k66}nineteen
+Dialogue: 0,0:00:49.50,0:00:51.24,Cap,,0,0,0,,{\k41}fifty {\k25}and {\k66}nineteen {\k42}sixty
+Dialogue: 0,0:00:51.24,0:00:54.03,Cap,,0,0,0,,{\k41}eight {\k99}Seven {\k139}hundred
+Dialogue: 0,0:00:54.03,0:00:55.04,Cap,,0,0,0,,{\k24}Which {\k29}raises {\k14}the {\k34}obvious
+Dialogue: 0,0:00:55.04,0:00:56.39,Cap,,0,0,0,,{\k38}question {\k22}If {\k33}one {\k43}bomb
+Dialogue: 0,0:00:56.39,0:00:58.34,Cap,,0,0,0,,{\k54}could {\k43}come {\k43}that {\k54}close
+Dialogue: 0,0:00:58.34,0:01:00.18,Cap,,0,0,0,,{\k43}what {\k43}were {\k33}the {\k65}others
+Dialogue: 0,0:01:00.18,0:01:00.61,Cap,,0,0,0,,{\k43}like

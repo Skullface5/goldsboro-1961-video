@@ -1,0 +1,65 @@
+name: short
+
+on:
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Part number (1-11)"
+        required: true
+        default: "1"
+      ss:
+        description: "Cut start in the master timeline (seconds)"
+        required: true
+        default: "0.13"
+      t:
+        description: "Cut duration (seconds)"
+        required: true
+        default: "62.86"
+      caps:
+        description: "Captions file under shorts/"
+        required: true
+        default: "captions_p1.ass"
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ffmpeg + fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-dejavu-extra
+          ffmpeg -version | head -1
+          fc-match -f '%{file}\n' 'DejaVu Sans Mono:style=Oblique'
+
+      - name: Fetch 1080p master
+        run: |
+          set -e
+          curl -sSL --retry 5 --retry-all-errors -o src.mp4 \
+            https://github.com/Skullface5/goldsboro-1961-video/releases/download/build-47949169368/goldsboro-1961-1080p.mp4
+          ls -lh src.mp4
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate -of default=nw=1 src.mp4
+
+      - name: Render part ${{ inputs.part }}
+        run: bash shorts/render.sh "${{ inputs.part }}" "${{ inputs.ss }}" "${{ inputs.t }}" "shorts/${{ inputs.caps }}"
+
+      - name: QA stills + probe
+        run: |
+          set -e
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/short-part${{ inputs.part }}.mp4")
+          echo "duration=$DUR"
+          for frac in 0.02 0.25 0.55 0.85; do
+            ts=$(awk -v d="$DUR" -v f="$frac" 'BEGIN{printf "%.2f", d*f}')
+            ffmpeg -v error -y -ss "$ts" -i "out/short-part${{ inputs.part }}.mp4" -frames:v 1 "out/qa-${{ inputs.part }}-${ts}.jpg"
+          done
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate \
+            -of default=nw=1 "out/short-part${{ inputs.part }}.mp4"
+          ls -lh out/
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: goldsboro-short-part-${{ inputs.part }}
+          path: out/
+          retention-days: 14
